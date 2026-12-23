@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-08-27T14:48:54.373971",
+  "updated_at": "2026-12-23T14:51:10.534691",
   "channel": "@TopDealsGadgetss",
   "products": [
+    {
+      "product_id": "3256807296643529",
+      "title": "Resistance Bands Elastic Resistance Bands Set Gym Equipment for Home Fitness Elastic Bands Strength Agility Training Equ",
+      "price": 1.13,
+      "original_price": 1.13,
+      "discount_percent": 0.0,
+      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/S27598d71254a4f158fc698ec75f794f5B.png",
+      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256807296643529.html",
+      "niche": "fitness_health",
+      "posted_at": "2026-12-23T14:51:10.534660",
+      "platform": "instagram"
+    },
     {
       "product_id": "test123",
       "title": "Test Product",
