@@ -6,10 +6,14 @@ import datetime
 import io
 import json
 import logging
+import math
+import random
+import struct
 import subprocess
 import sys
 import time
 import urllib.request
+import wave
 from pathlib import Path
 
 import requests
@@ -52,6 +56,49 @@ def usd_rate():
         return None
 
 
+def make_music(path: Path, seed: int) -> Path:
+    """Batida original gerada por codigo (120 BPM): sem ficheiros nem direitos de terceiros."""
+    rate, beat = 44100, 0.5
+    total = rate * SECONDS
+    mix = [0.0] * total
+    noise = random.Random(seed)
+
+    def add(start, length, wave_at):
+        first = int(start * rate)
+        for i in range(min(int(length * rate), total - first)):
+            mix[first + i] += wave_at(i / rate)
+
+    def tone(freq, volume, decay):
+        return lambda t: volume * math.sin(2 * math.pi * freq * t) * math.exp(-decay * t) * min(1.0, t * 200)
+
+    base = 220.0 * 2 ** (seed % 5 / 12)
+    chords = [(0, 3, 7), (-4, 0, 3), (-9, -5, -2), (-2, 2, 5)]
+    for n in range(int(SECONDS / beat)):
+        now = n * beat
+        chord = [base * 2 ** (step / 12) for step in chords[(n // 4) % len(chords)]]
+        add(now, 0.3, lambda t: 0.8 * math.sin(2 * math.pi * (45 * t + 4 * (1 - math.exp(-25 * t)))) * math.exp(-12 * t))
+        add(now + beat / 2, 0.06, lambda t: 0.16 * noise.uniform(-1, 1) * math.exp(-70 * t))
+        if n % 2:
+            add(now, 0.15, lambda t: 0.3 * noise.uniform(-1, 1) * math.exp(-28 * t))
+        add(now + beat / 2, 0.25, tone(chord[0] / 4, 0.35, 8))
+        for k in range(2):
+            add(now + k * beat / 2, 0.22, tone(chord[(n * 2 + k) % 3] * 2, 0.14, 11))
+        for freq in chord:
+            add(now, beat, tone(freq, 0.05, 1.5))
+
+    peak = max(abs(v) for v in mix) or 1.0
+    frames = bytearray()
+    for i, v in enumerate(mix):
+        fade = min(1.0, (total - i) / (rate * 0.4))
+        frames += struct.pack("<h", int(v / peak * 0.8 * fade * 32767))
+    with wave.open(str(path), "wb") as out:
+        out.setnchannels(1)
+        out.setsampwidth(2)
+        out.setframerate(rate)
+        out.writeframes(bytes(frames))
+    return path
+
+
 def _centered(draw, y, text, font, fill):
     draw.text((W // 2, y), text, font=font, fill=fill, anchor="ma")
 
@@ -87,12 +134,13 @@ def render(product: dict, photo: Image.Image, out: Path) -> Path:
     square.paste(photo, ((side - photo.width) // 2, (side - photo.height) // 2))
 
     out.parent.mkdir(parents=True, exist_ok=True)
+    music = make_music(out.with_suffix(".wav"), datetime.date.today().toordinal())
     ffmpeg = subprocess.Popen(
         ["ffmpeg", "-y", "-loglevel", "error",
          "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
-         "-f", "lavfi", "-i", "anullsrc=r=48000:cl=stereo",
+         "-i", str(music),
          "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-pix_fmt", "yuv420p",
-         "-c:a", "aac", "-b:a", "128k", "-shortest", "-movflags", "+faststart", str(out)],
+         "-c:a", "aac", "-b:a", "128k", "-ar", "48000", "-ac", "2", "-shortest", "-movflags", "+faststart", str(out)],
         stdin=subprocess.PIPE)
     total = FPS * SECONDS
     for i in range(total):
@@ -103,7 +151,9 @@ def render(product: dict, photo: Image.Image, out: Path) -> Path:
         frame.paste(zoomed.crop((cut, cut, cut + side, cut + side)), ((W - side) // 2, 325))
         ffmpeg.stdin.write(frame.tobytes())
     ffmpeg.stdin.close()
-    if ffmpeg.wait() != 0:
+    code = ffmpeg.wait()
+    music.unlink(missing_ok=True)
+    if code != 0:
         raise RuntimeError("o ffmpeg falhou")
     return out
 
