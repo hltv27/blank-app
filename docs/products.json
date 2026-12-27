@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-27T18:00:52.471267",
+  "updated_at": "2026-12-27T18:59:01.151101",
   "channel": "@TopDealsGadgetss",
   "products": [
+    {
+      "product_id": "3256810625420482",
+      "title": "Resistance Bands Set Professional-grade Resistance Bands Set Agility Training Muscle Training with Resistance Bands for ",
+      "price": 13.33,
+      "original_price": 13.33,
+      "discount_percent": 0.0,
+      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/S01d8965a5e5841a5934f436821e91e6cy.png",
+      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256810625420482.html",
+      "niche": "fitness_health",
+      "posted_at": "2026-12-27T18:59:01.151036",
+      "platform": "telegram"
+    },
     {
       "product_id": "3256805885328498",
       "title": "Double-Sided Adhesive Wall Hooks Hanger Strong Transparent Suction Cup Sucker Hooks Kitchen Bathroom Storage Plug Socket",
@@ -589,18 +601,6 @@
       "niche": "fashion_accessories",
       "posted_at": "2026-12-23T20:55:00.947627",
       "platform": "telegram"
-    },
-    {
-      "product_id": "3256808784911109",
-      "title": "POEDAGAR Fashion Square Quartz Man Clock Waterproof Luminous Date Stainless Steel Watches For Men Luxury Business Men Wr",
-      "price": 5.92,
-      "original_price": 5.92,
-      "discount_percent": 0.0,
-      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sa370be0671604964808932c881ab5751L.jpg",
-      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256808784911109.html",
-      "niche": "fashion_accessories",
-      "posted_at": "2026-12-23T19:03:11.280397",
-      "platform": "instagram"
     }
   ]
 }
