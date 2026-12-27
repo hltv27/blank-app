@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-27T10:57:01.074927",
+  "updated_at": "2026-12-27T11:09:21.482325",
   "channel": "@TopDealsGadgetss",
   "products": [
+    {
+      "product_id": "3256812278786742",
+      "title": "Home Stainless Steel Sink Drain Basket Hanging Storage Rack, Expandable Organizer Box, Home Storage Basket, Household Su",
+      "price": 3.79,
+      "original_price": 3.79,
+      "discount_percent": 0.0,
+      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/S2c0e3a1349124807a7349a318594fb709.jpg",
+      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256812278786742.html",
+      "niche": "home_smart",
+      "posted_at": "2026-12-27T11:09:21.482241",
+      "platform": "instagram"
+    },
     {
       "product_id": "3256810253156252",
       "title": "Resistance Bands for Working Out Exercise Bands Physical Therapy Outdoor Fitness Training Pilates Home Gym Stretch Elast",
@@ -589,18 +601,6 @@
       "niche": "fitness_health",
       "posted_at": "2026-12-23T14:51:10.534660",
       "platform": "instagram"
-    },
-    {
-      "product_id": "test123",
-      "title": "Test Product",
-      "price": 9.99,
-      "original_price": 9.99,
-      "discount_percent": 0,
-      "image_url": "",
-      "affiliate_url": "http://example.com",
-      "niche": "tech",
-      "posted_at": "2026-08-27T14:48:54.373944",
-      "platform": "test"
     }
   ]
 }
