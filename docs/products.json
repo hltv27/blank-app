@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-27T19:03:10.508621",
+  "updated_at": "2026-12-27T20:55:01.489485",
   "channel": "@TopDealsGadgetss",
   "products": [
+    {
+      "product_id": "3256805843981521",
+      "title": "NAVIFORCE Brand Men Fashion Quartz Watches Male Leather Strap Sport Waterproof Wristwatches CalendarClock Relogio Mascul",
+      "price": 14.65,
+      "original_price": 14.65,
+      "discount_percent": 0.0,
+      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/S731ee6e01b7a4a31b945608ef99839e44.jpg",
+      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256805843981521.html",
+      "niche": "fashion_accessories",
+      "posted_at": "2026-12-27T20:55:01.489429",
+      "platform": "telegram"
+    },
     {
       "product_id": "3256808302507651",
       "title": "OLEVS 5885 Man Watch Original Brand Waterproof Quartz Watch Stainless Steel Strap Automatic Date Mens Gifts Watches For ",
@@ -589,18 +601,6 @@
       "niche": "tech_gadgets",
       "posted_at": "2026-12-24T07:08:11.384128",
       "platform": "instagram"
-    },
-    {
-      "product_id": "3256811986546839",
-      "title": "24pcs Silicone Single-Sided Suction Cups, Strong Adhesive Durable Suction Pads, Multiple Sizes, Stick On Smooth Surfaces",
-      "price": 1.09,
-      "original_price": 1.09,
-      "discount_percent": 0.0,
-      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/S8999fff03d9545e292f41b6cea2cec14u.jpg",
-      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256811986546839.html",
-      "niche": "tech_gadgets",
-      "posted_at": "2026-12-24T07:00:01.188030",
-      "platform": "telegram"
     }
   ]
 }
