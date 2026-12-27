@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-27T11:09:21.482325",
+  "updated_at": "2026-12-27T12:57:01.125702",
   "channel": "@TopDealsGadgetss",
   "products": [
+    {
+      "product_id": "3256803032388735",
+      "title": "Relogio Masculino CURREN Hot Fashion Mens Watches Top Brand Luxury Wrist Watch Quartz Clock Watch Men Waterproof Chronog",
+      "price": 21.04,
+      "original_price": 21.04,
+      "discount_percent": 0.0,
+      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/S79d083fbcba14555b25292b26f210dd5u.jpg",
+      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256803032388735.html",
+      "niche": "fashion_accessories",
+      "posted_at": "2026-12-27T12:57:01.125647",
+      "platform": "telegram"
+    },
     {
       "product_id": "3256812278786742",
       "title": "Home Stainless Steel Sink Drain Basket Hanging Storage Rack, Expandable Organizer Box, Home Storage Basket, Household Su",
@@ -589,18 +601,6 @@
       "niche": "tech_gadgets",
       "posted_at": "2026-12-23T15:10:01.277531",
       "platform": "telegram"
-    },
-    {
-      "product_id": "3256807296643529",
-      "title": "Resistance Bands Elastic Resistance Bands Set Gym Equipment for Home Fitness Elastic Bands Strength Agility Training Equ",
-      "price": 1.13,
-      "original_price": 1.13,
-      "discount_percent": 0.0,
-      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/S27598d71254a4f158fc698ec75f794f5B.png",
-      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256807296643529.html",
-      "niche": "fitness_health",
-      "posted_at": "2026-12-23T14:51:10.534660",
-      "platform": "instagram"
     }
   ]
 }
