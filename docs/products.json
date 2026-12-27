@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-27T15:10:01.197838",
+  "updated_at": "2026-12-27T17:10:01.271234",
   "channel": "@TopDealsGadgetss",
   "products": [
+    {
+      "product_id": "3256809458551370",
+      "title": "1-12Pcs Multifunctional Belt Organizer Hanging Tie Rack Belt Hanger Clothes Rack Organizer Tie Rack Home Closet Organize",
+      "price": 3.69,
+      "original_price": 3.69,
+      "discount_percent": 0.0,
+      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/S9a4cded5152e4cff99b7711ee510a385k.jpg",
+      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256809458551370.html",
+      "niche": "home_smart",
+      "posted_at": "2026-12-27T17:10:01.271162",
+      "platform": "telegram"
+    },
     {
       "product_id": "3256807544563889",
       "title": "Car Phone Holder Mount Joyroom Car Phone Holder Mount 360° Widest View Universal Handsfree Auto Air Vent Flexible Long A",
@@ -589,18 +601,6 @@
       "niche": "fitness_health",
       "posted_at": "2026-12-23T18:59:01.108470",
       "platform": "telegram"
-    },
-    {
-      "product_id": "3256807308569242",
-      "title": "3pcs, Plastic 9-Hole Foldable Hangers, Heavy Duty Space Saving Clothes Organizer Hangers, For Room, Closet, Wardrobe, Ho",
-      "price": 1.09,
-      "original_price": 1.09,
-      "discount_percent": 0.0,
-      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/S4537d55797ee4e468a9d0c8003fa1c5cL.jpg",
-      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256807308569242.html",
-      "niche": "home_smart",
-      "posted_at": "2026-12-23T18:00:48.871802",
-      "platform": "instagram"
     }
   ]
 }
