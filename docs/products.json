@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-27T12:57:01.125702",
+  "updated_at": "2026-12-27T14:51:20.439658",
   "channel": "@TopDealsGadgetss",
   "products": [
+    {
+      "product_id": "3256812724144823",
+      "title": "4 foot pedal resistance bands, sit up assistant, portable home fitness equipment for abdominal and leg exercises. Resist",
+      "price": 5.25,
+      "original_price": 5.25,
+      "discount_percent": 0.0,
+      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/S00508bd65cec49d392c5c07d740e556co.jpg",
+      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256812724144823.html",
+      "niche": "fitness_health",
+      "posted_at": "2026-12-27T14:51:20.439590",
+      "platform": "instagram"
+    },
     {
       "product_id": "3256803032388735",
       "title": "Relogio Masculino CURREN Hot Fashion Mens Watches Top Brand Luxury Wrist Watch Quartz Clock Watch Men Waterproof Chronog",
@@ -588,18 +600,6 @@
       "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256810285056165.html",
       "niche": "home_smart",
       "posted_at": "2026-12-23T17:10:01.270440",
-      "platform": "telegram"
-    },
-    {
-      "product_id": "3256812018795761",
-      "title": "Adjustable Phone Holder Stand Portable Foldable Desktop Phone Support  Universal Cell Phone Stand for iPhone, Samsung",
-      "price": 1.09,
-      "original_price": 1.09,
-      "discount_percent": 0.0,
-      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sddfe5bfb89324fa7a66afe8570c4d720Y.jpg",
-      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256812018795761.html",
-      "niche": "tech_gadgets",
-      "posted_at": "2026-12-23T15:10:01.277531",
       "platform": "telegram"
     }
   ]
