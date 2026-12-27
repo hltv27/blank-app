@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-27T14:51:20.439658",
+  "updated_at": "2026-12-27T15:10:01.197838",
   "channel": "@TopDealsGadgetss",
   "products": [
+    {
+      "product_id": "3256807544563889",
+      "title": "Car Phone Holder Mount Joyroom Car Phone Holder Mount 360° Widest View Universal Handsfree Auto Air Vent Flexible Long A",
+      "price": 10.04,
+      "original_price": 10.04,
+      "discount_percent": 0.0,
+      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/S7f04c4cbb9864009a0edea9f8f11f139h.jpg",
+      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256807544563889.html",
+      "niche": "tech_gadgets",
+      "posted_at": "2026-12-27T15:10:01.197771",
+      "platform": "telegram"
+    },
     {
       "product_id": "3256812724144823",
       "title": "4 foot pedal resistance bands, sit up assistant, portable home fitness equipment for abdominal and leg exercises. Resist",
@@ -589,18 +601,6 @@
       "niche": "home_smart",
       "posted_at": "2026-12-23T18:00:48.871802",
       "platform": "instagram"
-    },
-    {
-      "product_id": "3256810285056165",
-      "title": "Cute Star-Shaped Toothbrush Holder  Freestanding Bathroom Organizer with Cute Face Design, Space-Saving Toothbrush & Too",
-      "price": 1.09,
-      "original_price": 1.09,
-      "discount_percent": 0.0,
-      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/S1f6a955843c8481bb1d514541b365ece7.jpg",
-      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256810285056165.html",
-      "niche": "home_smart",
-      "posted_at": "2026-12-23T17:10:01.270440",
-      "platform": "telegram"
     }
   ]
 }
