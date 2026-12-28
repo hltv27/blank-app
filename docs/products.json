@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-28T17:10:02.115962",
+  "updated_at": "2026-12-28T18:59:01.071768",
   "channel": "@TopDealsGadgetss",
   "products": [
+    {
+      "product_id": "3256810429966423",
+      "title": "Resistance Bands Set Fitness Resistance Bands Set Pull-up Workout Assist Strap Yoga and Pilates Accessories Agility Trai",
+      "price": 21.85,
+      "original_price": 21.85,
+      "discount_percent": 0.0,
+      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/S804d6aa0b05045c4b545db679cc1d8d5h.png",
+      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256810429966423.html",
+      "niche": "fitness_health",
+      "posted_at": "2026-12-28T18:59:01.071697",
+      "platform": "telegram"
+    },
     {
       "product_id": "3256805996568251",
       "title": "Punch-free Hanging Cup Holder Punch-free Double-row Hooks Kitchen Cupboard Under Shelf Mug Cup Hanger Hook Iron Hanging ",
@@ -589,18 +601,6 @@
       "niche": "fashion_accessories",
       "posted_at": "2026-12-24T19:03:10.622422",
       "platform": "instagram"
-    },
-    {
-      "product_id": "3256811920307987",
-      "title": "New 1Pcs Tough Latex Resistance Band Elastic Exercise Strength Pull-Ups Auxiliary Band Fitness Equipment Strengthening T",
-      "price": 2.52,
-      "original_price": 2.52,
-      "discount_percent": 0.0,
-      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/S29fdb533720f4994bb0fb1cd3d4fd6e00.jpg",
-      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256811920307987.html",
-      "niche": "fitness_health",
-      "posted_at": "2026-12-24T18:59:01.103702",
-      "platform": "telegram"
     }
   ]
 }
