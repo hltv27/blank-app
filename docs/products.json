@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-28T11:09:20.248318",
+  "updated_at": "2026-12-28T12:57:01.264618",
   "channel": "@TopDealsGadgetss",
   "products": [
+    {
+      "product_id": "3256811843441089",
+      "title": "POEDAGAR Square Luxury Men Clock Waterproof Luminous Date Week Quartz Man Wristwatch Stainless Steel Fashion Men's Watch",
+      "price": 25.29,
+      "original_price": 25.29,
+      "discount_percent": 0.0,
+      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/Se322d3ffcf5f4ae892d86b3d6496a792y.png",
+      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256811843441089.html",
+      "niche": "fashion_accessories",
+      "posted_at": "2026-12-28T12:57:01.264568",
+      "platform": "telegram"
+    },
     {
       "product_id": "3256810137184338",
       "title": "Adjustable Drawer Organizers 6/8/10/12-Pack Adjustable Drawer Organizers, Clear Expandable Dresser Organizers for Storin",
@@ -589,18 +601,6 @@
       "niche": "tech_gadgets",
       "posted_at": "2026-12-24T15:10:01.302166",
       "platform": "telegram"
-    },
-    {
-      "product_id": "3256807293848564",
-      "title": "Resistance bands Elastic Home training yoga sport resistance bands Fitness Elastic Resistance Bands Stretching Pilates C",
-      "price": 1.09,
-      "original_price": 1.09,
-      "discount_percent": 0.0,
-      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sb27cd12adac5499a82eabf1d5359c4bdd.png",
-      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256807293848564.html",
-      "niche": "fitness_health",
-      "posted_at": "2026-12-24T14:51:21.341695",
-      "platform": "instagram"
     }
   ]
 }
