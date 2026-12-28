@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-28T09:10:01.523304",
+  "updated_at": "2026-12-28T10:57:01.366230",
   "channel": "@TopDealsGadgetss",
   "products": [
+    {
+      "product_id": "3256812509646886",
+      "title": "Resistance Bands 5Pcs/11Pcs Resistance Bands and Accessory Sets, Pull Up Assistance Bands, Exercise Bands for Men and Wo",
+      "price": 14.25,
+      "original_price": 14.25,
+      "discount_percent": 0.0,
+      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sbd8db5cf32cf4581bc5782061dd20e6b6.png",
+      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256812509646886.html",
+      "niche": "fitness_health",
+      "posted_at": "2026-12-28T10:57:01.366169",
+      "platform": "telegram"
+    },
     {
       "product_id": "3256807060472961",
       "title": "5 Layers Non-slip Clothes Hangers 5 Layers Multi-functional Clothes Hangers Non-slip Pant Storage Rack Cloth Rack with M",
@@ -589,18 +601,6 @@
       "niche": "fashion_accessories",
       "posted_at": "2026-12-24T12:57:01.338540",
       "platform": "telegram"
-    },
-    {
-      "product_id": "3256809309121786",
-      "title": "Foldable Pants Hanger Multi Layer Non Slip Clips Space Saving Closet Organizer for Trousers Storage Collapsible Hanging ",
-      "price": 1.09,
-      "original_price": 1.09,
-      "discount_percent": 0.0,
-      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/S4cc9f52d14fe49e0948f82a4655c0043Q.jpg",
-      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256809309121786.html",
-      "niche": "home_smart",
-      "posted_at": "2026-12-24T11:09:15.363884",
-      "platform": "instagram"
     }
   ]
 }
