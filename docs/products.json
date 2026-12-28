@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-28T07:08:20.918001",
+  "updated_at": "2026-12-28T09:10:01.523304",
   "channel": "@TopDealsGadgetss",
   "products": [
+    {
+      "product_id": "3256807060472961",
+      "title": "5 Layers Non-slip Clothes Hangers 5 Layers Multi-functional Clothes Hangers Non-slip Pant Storage Rack Cloth Rack with M",
+      "price": 4.02,
+      "original_price": 4.02,
+      "discount_percent": 0.0,
+      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sc3297d184d974fbd80c7fbcbae150090G.png",
+      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256807060472961.html",
+      "niche": "home_smart",
+      "posted_at": "2026-12-28T09:10:01.523253",
+      "platform": "telegram"
+    },
     {
       "product_id": "3256809505249378",
       "title": "Smartphone Auto Clicker For Screen Auto Clicker For Smart Phone Apps Video Live Streaming Gadget Smartphone Game Screen ",
@@ -589,18 +601,6 @@
       "niche": "home_smart",
       "posted_at": "2026-12-24T11:09:15.363884",
       "platform": "instagram"
-    },
-    {
-      "product_id": "3256809666578613",
-      "title": "Resistance Bands Set 5Pcs Tpe Resistance Bands Fitness Set Rubber Loop Strength Training Workout Expander Yoga Gym Equip",
-      "price": 5.49,
-      "original_price": 5.49,
-      "discount_percent": 0.0,
-      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sbd52364caba3457087d7b55d704de915o.png",
-      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256809666578613.html",
-      "niche": "fitness_health",
-      "posted_at": "2026-12-24T10:57:01.107497",
-      "platform": "telegram"
     }
   ]
 }
