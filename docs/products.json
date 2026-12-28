@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-28T14:51:15.997429",
+  "updated_at": "2026-12-28T15:10:01.351217",
   "channel": "@TopDealsGadgetss",
   "products": [
+    {
+      "product_id": "3256811756358092",
+      "title": "New 3D HD Magnifier Large Screen Amplifier Curved Screen Mobile Phone Screen Magnifier Smartphone Video Amplifier Holder",
+      "price": 3.65,
+      "original_price": 3.65,
+      "discount_percent": 0.0,
+      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/S90b231f978ed4f2c801a8e1d75facc73i.jpg",
+      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256811756358092.html",
+      "niche": "tech_gadgets",
+      "posted_at": "2026-12-28T15:10:01.351140",
+      "platform": "telegram"
+    },
     {
       "product_id": "3256812477768275",
       "title": "5-Piece Resistance Band Set with Door Anchor for Men and Women, Assisted Pull-Up Bands for Exercise Stretching and Muscl",
@@ -589,18 +601,6 @@
       "niche": "fitness_health",
       "posted_at": "2026-12-24T18:00:53.570879",
       "platform": "instagram"
-    },
-    {
-      "product_id": "3256809394309230",
-      "title": "Egg Organizer Refrigerator Bilayer Fridge Egg Storage Box Automatic Rolling Eggs Holder Rack Ladder Style Refrigerator E",
-      "price": 6.99,
-      "original_price": 6.99,
-      "discount_percent": 0.0,
-      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/S9d42b9ca323d41c084e3ee8f8f9001e8w.jpg",
-      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256809394309230.html",
-      "niche": "home_smart",
-      "posted_at": "2026-12-24T17:10:01.467830",
-      "platform": "telegram"
     }
   ]
 }
