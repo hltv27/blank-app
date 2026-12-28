@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-28T12:57:01.264618",
+  "updated_at": "2026-12-28T14:51:15.997429",
   "channel": "@TopDealsGadgetss",
   "products": [
+    {
+      "product_id": "3256812477768275",
+      "title": "5-Piece Resistance Band Set with Door Anchor for Men and Women, Assisted Pull-Up Bands for Exercise Stretching and Muscl",
+      "price": 14.49,
+      "original_price": 14.49,
+      "discount_percent": 0.0,
+      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/S7c4afb705ce34b45a5db79c4ed787f245.jpg",
+      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256812477768275.html",
+      "niche": "fitness_health",
+      "posted_at": "2026-12-28T14:51:15.997386",
+      "platform": "instagram"
+    },
     {
       "product_id": "3256811843441089",
       "title": "POEDAGAR Square Luxury Men Clock Waterproof Luminous Date Week Quartz Man Wristwatch Stainless Steel Fashion Men's Watch",
@@ -588,18 +600,6 @@
       "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256809394309230.html",
       "niche": "home_smart",
       "posted_at": "2026-12-24T17:10:01.467830",
-      "platform": "telegram"
-    },
-    {
-      "product_id": "3256812299728054",
-      "title": "90 Degree USB Type C Cable 100W Quick Charging Data Transfer Cables Portable Right Angle USB-C Wire for IPhone Samsung X",
-      "price": 3.65,
-      "original_price": 3.65,
-      "discount_percent": 0.0,
-      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/S2b3ee8ef40e04b98b848b81fa7cb3cc3t.jpg",
-      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256812299728054.html",
-      "niche": "tech_gadgets",
-      "posted_at": "2026-12-24T15:10:01.302166",
       "platform": "telegram"
     }
   ]
