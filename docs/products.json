@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-28T15:10:01.351217",
+  "updated_at": "2026-12-28T17:10:02.115962",
   "channel": "@TopDealsGadgetss",
   "products": [
+    {
+      "product_id": "3256805996568251",
+      "title": "Punch-free Hanging Cup Holder Punch-free Double-row Hooks Kitchen Cupboard Under Shelf Mug Cup Hanger Hook Iron Hanging ",
+      "price": 6.36,
+      "original_price": 6.36,
+      "discount_percent": 0.0,
+      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sf50375ac96614e4cba12bbf9fbc90cc9B.png",
+      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256805996568251.html",
+      "niche": "home_smart",
+      "posted_at": "2026-12-28T17:10:02.115913",
+      "platform": "telegram"
+    },
     {
       "product_id": "3256811756358092",
       "title": "New 3D HD Magnifier Large Screen Amplifier Curved Screen Mobile Phone Screen Magnifier Smartphone Video Amplifier Holder",
@@ -589,18 +601,6 @@
       "niche": "fitness_health",
       "posted_at": "2026-12-24T18:59:01.103702",
       "platform": "telegram"
-    },
-    {
-      "product_id": "3256806809050351",
-      "title": "11pcs TPE Resistance Bands Set, Resistance Bands With Door Anchor, Handles, Carry Bag, Legs Ankle Straps, Exercise Bands",
-      "price": 7.55,
-      "original_price": 7.55,
-      "discount_percent": 0.0,
-      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/S1c91a3f845ac4db4bd0929b6f485c35fh.jpg",
-      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256806809050351.html",
-      "niche": "fitness_health",
-      "posted_at": "2026-12-24T18:00:53.570879",
-      "platform": "instagram"
     }
   ]
 }
