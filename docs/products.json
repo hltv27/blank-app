@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-29T18:00:55.828516",
+  "updated_at": "2026-12-29T18:59:00.997388",
   "channel": "@TopDealsGadgetss",
   "products": [
+    {
+      "product_id": "3256806541263129",
+      "title": "Multi-functional Tension Rope One Tension Belt Fitness Training Equipment Elastic Rope Belt 11 Pcs Tensioner Set",
+      "price": 7.49,
+      "original_price": 7.49,
+      "discount_percent": 0.0,
+      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/S03de6226bbac410190dedaa28968ae6ar.jpg",
+      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256806541263129.html",
+      "niche": "fitness_health",
+      "posted_at": "2026-12-29T18:59:00.997320",
+      "platform": "telegram"
+    },
     {
       "product_id": "3256813642205163",
       "title": "SMAEL 8136 Men's Transparent Military Sport Dual Display Watch - 50M Waterproof LED Backlight Alarm Stopwatch, Shock Res",
@@ -589,18 +601,6 @@
       "niche": "fashion_accessories",
       "posted_at": "2026-12-25T19:03:20.300463",
       "platform": "instagram"
-    },
-    {
-      "product_id": "3256807146971896",
-      "title": "3pcs/set, Yoga Tension Belt, Elastic Fitness Resistance Band For Men Women, Yoga Stretch Belt For Strength Training",
-      "price": 5.65,
-      "original_price": 5.65,
-      "discount_percent": 0.0,
-      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/S0a2327e6507b447a8d3d7c6cf619ac27o.jpg",
-      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256807146971896.html",
-      "niche": "fitness_health",
-      "posted_at": "2026-12-25T18:59:01.096290",
-      "platform": "telegram"
     }
   ]
 }
