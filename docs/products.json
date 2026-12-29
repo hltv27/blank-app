@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-29T11:09:21.277035",
+  "updated_at": "2026-12-29T12:57:01.098623",
   "channel": "@TopDealsGadgetss",
   "products": [
+    {
+      "product_id": "3256805092222770",
+      "title": "CURREN Top Brand Men's Watches Luxury Square Quartz Wristwatch  Waterproof Luminous Chronograph Watch for Men Date Clock",
+      "price": 25.44,
+      "original_price": 25.44,
+      "discount_percent": 0.0,
+      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/S182893de220045f59e85afe28b288391X.png",
+      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256805092222770.html",
+      "niche": "fashion_accessories",
+      "posted_at": "2026-12-29T12:57:01.098552",
+      "platform": "telegram"
+    },
     {
       "product_id": "3256811932277064",
       "title": "4-Pack Non-Perforated Garbage Bag Storage Rack, Adjustable Spacing Kitchen Storage Rack, Suitable for Garbage Bags, Plas",
@@ -589,18 +601,6 @@
       "niche": "fitness_health",
       "posted_at": "2026-12-25T14:51:20.512133",
       "platform": "instagram"
-    },
-    {
-      "product_id": "3256805581170370",
-      "title": "Watch ADDIESDIVE Men's ADDIESDIVE Stainless Steel Watch Men's European and American Business Leisure Quartz Watch Waterp",
-      "price": 42.67,
-      "original_price": 42.67,
-      "discount_percent": 0.0,
-      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/S3c6975864b114bcb8a50091e7a527454I.png",
-      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256805581170370.html",
-      "niche": "fashion_accessories",
-      "posted_at": "2026-12-25T12:57:01.728890",
-      "platform": "telegram"
     }
   ]
 }
