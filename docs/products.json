@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-29T07:08:20.110836",
+  "updated_at": "2026-12-29T09:10:01.108546",
   "channel": "@TopDealsGadgetss",
   "products": [
+    {
+      "product_id": "3256809685371606",
+      "title": "1pc Space-Saving Stainless Steel Pot Lid and Cutting Board Organizer Combo - Heavy-Duty Countertop Rack, kitchen organiz",
+      "price": 4.05,
+      "original_price": 4.05,
+      "discount_percent": 0.0,
+      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/S2b0a16d6140f43d19a818df8755b65c77.jpg",
+      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256809685371606.html",
+      "niche": "home_smart",
+      "posted_at": "2026-12-29T09:10:01.108498",
+      "platform": "telegram"
+    },
     {
       "product_id": "3256806022825897",
       "title": "2/4/6pcs Charging Port Anti-Dust Dust Plug for iPhone 14 Samsung Xiaomi Huawei USB Type-C Port Protector Silicone Dustpl",
@@ -588,18 +600,6 @@
       "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256808762146237.html",
       "niche": "fitness_health",
       "posted_at": "2026-12-25T10:57:01.494486",
-      "platform": "telegram"
-    },
-    {
-      "product_id": "3256811755807766",
-      "title": "Makeup Organizer Transparent Multi-layer Drawer Makeup Organizer, Transparent Cosmetic Storage Box, Desktop Vanity Organ",
-      "price": 6.95,
-      "original_price": 6.95,
-      "discount_percent": 0.0,
-      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/S7dbf18c2876944e4a423f1905ac1ec94W.png",
-      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256811755807766.html",
-      "niche": "home_smart",
-      "posted_at": "2026-12-25T09:10:01.132432",
       "platform": "telegram"
     }
   ]
