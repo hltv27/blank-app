@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-29T17:10:01.117945",
+  "updated_at": "2026-12-29T18:00:55.828516",
   "channel": "@TopDealsGadgetss",
   "products": [
+    {
+      "product_id": "3256813642205163",
+      "title": "SMAEL 8136 Men's Transparent Military Sport Dual Display Watch - 50M Waterproof LED Backlight Alarm Stopwatch, Shock Res",
+      "price": 18.39,
+      "original_price": 18.39,
+      "discount_percent": 0.0,
+      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/S9584e361000248c786327309ef048578v.jpg",
+      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256813642205163.html",
+      "niche": "fashion_accessories",
+      "posted_at": "2026-12-29T18:00:55.828452",
+      "platform": "instagram"
+    },
     {
       "product_id": "3256811753890476",
       "title": "60/6/9/12Pack Drawer Organizers Clear Plastic Tub Containers for Bathroom Dressing Table Storage, Home Organization Make",
@@ -589,18 +601,6 @@
       "niche": "fitness_health",
       "posted_at": "2026-12-25T18:59:01.096290",
       "platform": "telegram"
-    },
-    {
-      "product_id": "3256806656497516",
-      "title": "Watch VA VA VOOM Luxury Rhinestone Watch Men Fashion Business 41mm Case Luminous Stainless Steel 3Bar Waterproof Quartz ",
-      "price": 9.05,
-      "original_price": 9.05,
-      "discount_percent": 0.0,
-      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/S68da38d50f5d4a7fb5558bec2ba491b2O.jpg",
-      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256806656497516.html",
-      "niche": "fashion_accessories",
-      "posted_at": "2026-12-25T18:00:53.906044",
-      "platform": "instagram"
     }
   ]
 }
