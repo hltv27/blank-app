@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-29T10:57:01.140367",
+  "updated_at": "2026-12-29T11:09:21.277035",
   "channel": "@TopDealsGadgetss",
   "products": [
+    {
+      "product_id": "3256811932277064",
+      "title": "4-Pack Non-Perforated Garbage Bag Storage Rack, Adjustable Spacing Kitchen Storage Rack, Suitable for Garbage Bags, Plas",
+      "price": 2.79,
+      "original_price": 2.79,
+      "discount_percent": 0.0,
+      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/Scdfc4801bf774f19916d0521fe417c95K.jpg",
+      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256811932277064.html",
+      "niche": "home_smart",
+      "posted_at": "2026-12-29T11:09:21.276987",
+      "platform": "instagram"
+    },
     {
       "product_id": "3256807309441741",
       "title": "Resistance Band Fitness 5~120lbs Fitness Resistance Band Boxing Agility Training Workout Gym Equipment Yoga Pilates Acce",
@@ -589,18 +601,6 @@
       "niche": "fashion_accessories",
       "posted_at": "2026-12-25T12:57:01.728890",
       "platform": "telegram"
-    },
-    {
-      "product_id": "3256808315766231",
-      "title": "Travel Cable Storage Bag Portable WaterProof Digital Electronic Organizer USB Data Line Charger Plug Storage Bag Cable O",
-      "price": 4.79,
-      "original_price": 4.79,
-      "discount_percent": 0.0,
-      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sb6306783ba8549cb9d2d4342b1bc3b57X.jpg",
-      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256808315766231.html",
-      "niche": "home_smart",
-      "posted_at": "2026-12-25T11:09:10.803021",
-      "platform": "instagram"
     }
   ]
 }
