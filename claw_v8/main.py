@@ -23,7 +23,7 @@ from config import (
     CHECK_POSICOES_FAST, CHECK_POSICOES, CAPITAL_MAX_BOT, RISCO_USDC,
     ALAVANCAGEM, TOP_N_FUTURES, FORCE_INCLUDE_SYMBOLS,
     PROFIT_LOCK_USDC, PROFIT_LOCK_STEP, SCORE_LONG_MIN, SCORE_SHORT_MIN,
-    SIGNAL_INTERVAL, SCAN_ALIGN_MIN
+    SIGNAL_INTERVAL, SCAN_ALIGN_MIN, SCAN_TOLERANCIA_MIN, SCAN_ALARME_H
 )
 import math
 from exchange import (
@@ -40,6 +40,7 @@ from storage import init_db, load_memory, save_memory, log_state_transition
 from analytics import print_full_report
 from telegram_handler import process_commands
 from kronos_signal import init_kronos, kronos_score
+from scan_clock import slot_scan, VigiaScan
 
 
 def _relatorio_diario(mem: dict):
@@ -232,7 +233,9 @@ def run():
     )
     print(f"[v8.0] Claw Agent a correr — {len(SYMBOLS)} pares")
 
-    ultimo_minuto_scan  = -1
+    ultimo_slot_scan    = None
+    vigia_scan          = VigiaScan(time.time(), SCAN_ALARME_H)
+    ultimo_scan_txt     = "ainda nenhum desde o arranque"
     ultima_sync_hora    = -1
     ultimo_resumo_hora  = -1
     # Carrega do SQLite — sobrevive a restarts (não perde dias)
@@ -321,7 +324,8 @@ def run():
                         f"📊 <b>Status {hora} UTC</b>\n"
                         f"Saldo: <b>{saldo_txt}</b> | Trades: {n_abertos}/{MAX_TRADES_ABERTOS}\n"
                         f"\n<b>Posições abertas:</b>\n{pos_txt}\n"
-                        f"\n<b>TRENDING</b> ({len(trending_list)}/{len(sample)}): {trend_txt}"
+                        f"\n<b>TRENDING</b> ({len(trending_list)}/{len(sample)}): {trend_txt}\n"
+                        f"\n🔎 Último scan: {ultimo_scan_txt}"
                     )
                     tg(msg)
                     print(f"[{hora}] Resumo horário enviado")
@@ -335,21 +339,34 @@ def run():
             gerir_posicoes(mem)
             mem = load_memory()
 
-            # ── Scan alinhado com velas de 15 min ─────────────────────
-            minuto         = now_utc.minute
+            # ── Alarme: bot vivo mas sem fazer scan ───────────────────
+            if vigia_scan.deve_avisar(time.time()):
+                horas = (time.time() - vigia_scan.ultimo_ok) / 3600
+                print(f"[{hora}] ALARME: sem scan válido há {horas:.1f}h")
+                tg(
+                    f"🚨 <b>SEM SCAN há {horas:.1f}h</b>\n"
+                    f"O bot está ligado mas não está a procurar trades.\n"
+                    f"Último scan: {ultimo_scan_txt}\n"
+                    f"Ver /root/claw.log na VPS."
+                )
+
+            # ── Scan alinhado com a vela (SCAN_ALIGN_MIN) ─────────────
             sleep_interval = CHECK_POSICOES_FAST if tem_posicoes else CHECK_POSICOES
-            if minuto % SCAN_ALIGN_MIN != 0 or minuto == ultimo_minuto_scan:
+            slot = slot_scan(now_utc, SCAN_ALIGN_MIN, SCAN_TOLERANCIA_MIN)
+            if slot is None or slot == ultimo_slot_scan:
                 time.sleep(sleep_interval)
                 continue
 
-            ultimo_minuto_scan = minuto
+            ultimo_slot_scan = slot
 
             if not em_sessao():
+                vigia_scan.ok(time.time())
                 print(f"[{hora}] Fora sessão")
                 continue
 
             bloqueado, motivo = circuit_breaker_activo(mem)
             if bloqueado:
+                vigia_scan.ok(time.time())
                 print(f"[{hora}] BLOQUEADO: {motivo}")
                 continue
 
@@ -561,6 +578,7 @@ def run():
                 save_memory(mem)
 
             if len(posicoes_reais) >= MAX_TRADES_ABERTOS:
+                vigia_scan.ok(time.time())
                 print(f"[{hora}] Max trades abertos ({len(posicoes_reais)})")
                 continue
 
@@ -577,6 +595,7 @@ def run():
                     save_memory(mem)
 
             # ── Scan dos pares ────────────────────────────────────────
+            pares_analisados = 0
             for symbol in SYMBOLS:
                 if symbol in posicoes_reais:
                     continue
@@ -584,6 +603,12 @@ def run():
                 klines = get_klines(symbol, interval=SIGNAL_INTERVAL)
                 if not klines or len(klines) < LOOKBACK // 2:
                     continue
+
+                # Só conta como scan válido se houver pelo menos um par com dados
+                pares_analisados += 1
+                vigia_scan.ok(time.time())
+                _heartbeat[0] = time.time()  # scan longo (Kronos em CPU) não é loop parado
+                ultimo_scan_txt = f"{now_utc.strftime('%d/%m %H:%M')} UTC, {pares_analisados} pares"
 
                 closes         = [float(k[4]) for k in klines]
                 highs          = [float(k[2]) for k in klines]

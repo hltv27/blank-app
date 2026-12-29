@@ -57,6 +57,7 @@ O bot arranca em **modo papel** (`PAPER_TRADING`, `config.py`): estratégia, fil
 - Resumo manual: `cd /root/blank-app/claw_v8 && python3 paper_report.py`
 - **Critério para voltar ao dinheiro real**: t-stat do líquido por trade > 2 (`media / (desvio / √n)`), avaliado aos 1000 trades em papel **ou** no fim do prazo **2026-12-31** (o que vier primeiro); no prazo com < 30 trades → INCONCLUSIVO (`paper.py:MIN_TRADES_VEREDICTO`/`PRAZO_VEREDICTO`/`MIN_TRADES_PRAZO`/`T_STAT_MIN`). Veredictos: A RECOLHER / APROVADO / REPROVADO (t<0) / INCONCLUSIVO — só APROVADO autoriza propor dinheiro real. Era ≥100 com líquido > 0 — uma estratégia sem edge passava ~50% das vezes. Parâmetros congelados durante a recolha; mudar a estratégia = recomeçar a contagem (novo `paper_trades.jsonl`)
 - **Ressalva de slippage**: `PAPER_SLIPPAGE = 0.0002` (0.02%) é igual para todos os 38 pares, incluindo alts finos (BIO, DATAIP, PNUT, KAITO, TRUMP…). É optimista para esses — um APROVADO em papel pode encolher em real só por execução. Antes de propor dinheiro real, ver `paper_report.py` por símbolo e desconfiar de lucro concentrado em pares ilíquidos
+- **⚠️ Amostra de 2026-10-10 a 2026-12-29 inválida** (bug #17): o scan corria uma vez por arranque; só existe 1 trade. Recomeçar a contagem após o deploy da correcção e definir novo prazo com o utilizador
 - **Recolha iniciada a 2026-10-10 ~13:00 UTC** com `paper_trades.jsonl` vazio (deploy do merge `e41d8e8`). Estratégia congelada até 2026-12-31 — inclui o Kronos (ver secção própria)
 - Dinheiro real só com `CLAW_PAPER=0` no ambiente do `run_loop.sh` — nunca sem confirmação do utilizador
 - Razão: 588 trades reais deram bruto −11.01 e comissões 85.94 → líquido ≈ −97 USDC (o `pnl` no SQLite é `unRealizedProfit`, bruto, sem comissões)
@@ -118,6 +119,7 @@ Se aparecerem bugs antigos de "posição tratada como manual" ou conflitos de ST
 | `backtest.py` | Motor de backtest standalone sobre dados históricos públicos da Binance (`python backtest.py --symbol BTCUSDC --days 90`) |
 | `spot_scanner.py` | Scanner multi-timeframe independente para Binance Spot (não é o bot de futures; alertas Telegram apenas, não executa ordens) |
 | `check_results.py` | Query rápida ao SQLite (`../claw_v8.db`) para win/loss e stats — corre manualmente, não faz parte do loop |
+| `scan_clock.py` | Quando fazer scan e alarme de scan parado (testes em `test_scan_clock.py`) |
 | `run_loop.sh` | Wrapper que reinicia `main.py` automaticamente (Termux) |
 
 ---
@@ -310,6 +312,12 @@ TOP_N_FUTURES       = 40       # top 40 pares USDC-M por volume
 - **Custo real**: saldo caiu de 310 → 195 USDC (3 SHORTs sem SL: ETHUSDC -6.58, XRPUSDC -6.59, SOLUSDC -7.64, mais trades subsequentes sem protecção)
 - **Fix**: removida a chamada `place_take_profit` de `abrir_trade` em `execution.py`; TP passa a ser gerido inteiramente por software (ROI_TP_IMEDIATO 12%, TP1 a 2R, TP2 a 3R, profit lock progressivo, TIME_TP)
 - O SL na exchange (`place_stop_market`) mantém-se como única ordem `closePosition` por símbolo
+
+### 17. Scan de pares corria uma única vez por arranque
+- **Causa**: `main.py` guardava só o minuto do último scan (`minuto == ultimo_minuto_scan`). Com `SCAN_ALIGN_MIN=60` o minuto é sempre 0, por isso o segundo scan nunca acontecia. Com 15 min não se notava (0/15/30/45)
+- **Sintoma**: relatório horário normal, "Trades: 0/5", e 1 trade em 11 semanas de modo papel
+- **Fix**: o scan é identificado por data+hora+minuto (`scan_clock.py:slot_scan`), com 5 min de tolerância; alarme no Telegram após 3h sem scan válido (`VigiaScan`); o status horário mostra o último scan
+- **Testes**: `python3 claw_v8/test_scan_clock.py`
 
 ---
 

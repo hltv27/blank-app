@@ -65,6 +65,8 @@ MAX_SHORTS_ALT      = 3
 # ─────────────────────────────────────────────
 SIGNAL_INTERVAL     = "1h"   # timeframe do sinal (era "5m")
 SCAN_ALIGN_MIN      = 60     # Fase 2: scan 1×/hora com vela fechada (era 15 — lia wicks)
+SCAN_TOLERANCIA_MIN = 5      # minutos após a hora em que o scan ainda pode arrancar
+SCAN_ALARME_H       = 3      # avisa no Telegram se passar este tempo sem scan válido
 
 ADX_TREND_MIN       = 22.5   # ADX mínimo (fallback / detect_market_mode)
 ADX_TREND_MIN_MAJOR = 22.5   # BTC, ETH, BNB — tendências mais limpas
