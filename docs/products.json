@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-29T20:55:01.086160",
+  "updated_at": "2026-12-30T07:00:01.497313",
   "channel": "@TopDealsGadgetss",
   "products": [
+    {
+      "product_id": "3256812883607563",
+      "title": "1/2/3PCS Type C Phone Charging Bracket Adapter 240W Fast Charging OTG Type-C Male to USB-C Female Converter With foldabl",
+      "price": 1.41,
+      "original_price": 1.41,
+      "discount_percent": 0.0,
+      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/S4ada7a7960d142d3b8f06b92b62b212dF.jpg",
+      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256812883607563.html",
+      "niche": "tech_gadgets",
+      "posted_at": "2026-12-30T07:00:01.497240",
+      "platform": "telegram"
+    },
     {
       "product_id": "2255799945858896",
       "title": "Curren Men's Watch Blue Dial Stainless Steel Band Date Mens Business Male Watches Waterproof Luxuries Men Wrist Watches ",
@@ -589,18 +601,6 @@
       "niche": "tech_gadgets",
       "posted_at": "2026-12-26T07:08:21.385367",
       "platform": "instagram"
-    },
-    {
-      "product_id": "3256813026988781",
-      "title": "Type C Retro Telephone Handset Anti Radiation Cell Phone Receiver Wired Mic Earphone For iPhone Samsung Android Phone",
-      "price": 6.39,
-      "original_price": 6.39,
-      "discount_percent": 0.0,
-      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sd8ab5863df5d4c7b96ca943465338efez.png",
-      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256813026988781.html",
-      "niche": "tech_gadgets",
-      "posted_at": "2026-12-26T07:00:01.315044",
-      "platform": "telegram"
     }
   ]
 }
