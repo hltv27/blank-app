@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-30T17:10:01.062343",
+  "updated_at": "2026-12-30T18:00:49.844031",
   "channel": "@TopDealsGadgetss",
   "products": [
+    {
+      "product_id": "3256812792281908",
+      "title": "2‑in‑1 Type‑C Male to Female Adapter,360°Rotatable Foldable Phone Stand,Fast Charging for Gaming Phone,Black Orange With",
+      "price": 2.25,
+      "original_price": 2.25,
+      "discount_percent": 0.0,
+      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sa9a9a97b72c44cd09723466f29ef5a662.jpg",
+      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256812792281908.html",
+      "niche": "tech_gadgets",
+      "posted_at": "2026-12-30T18:00:49.843943",
+      "platform": "instagram"
+    },
     {
       "product_id": "3256813049939074",
       "title": "2 Tier Slide Out Under Sink Organizer Pull Out Storage Basket with Hooks Cup for Kitchen Bathroom Cabinet Space Saving B",
@@ -589,18 +601,6 @@
       "niche": "fashion_accessories",
       "posted_at": "2026-12-26T19:03:19.168575",
       "platform": "instagram"
-    },
-    {
-      "product_id": "3256811349413857",
-      "title": "Resistance Bands Exercise New Resistance Bands, Pull Up Assistance Bands, Exercise Bands for Men or Women Home Fitness, ",
-      "price": 6.22,
-      "original_price": 6.22,
-      "discount_percent": 0.0,
-      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/S6d389c12c35c4c2f882e75d5fd510b8fm.png",
-      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256811349413857.html",
-      "niche": "fitness_health",
-      "posted_at": "2026-12-26T18:59:01.639273",
-      "platform": "telegram"
     }
   ]
 }
