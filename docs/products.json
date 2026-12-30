@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-30T10:57:01.156191",
+  "updated_at": "2026-12-30T11:09:13.986433",
   "channel": "@TopDealsGadgetss",
   "products": [
+    {
+      "product_id": "3256811363095665",
+      "title": "Organization Bedroom Wardrobe Boxes,Stackable Large Under-Bed Storage Boxes,Stackable Durable Non-Woven Fabric Clothes O",
+      "price": 5.29,
+      "original_price": 5.29,
+      "discount_percent": 0.0,
+      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/S97f29d50caeb4f48a0a77a6bc3c341a0t.jpg",
+      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256811363095665.html",
+      "niche": "home_smart",
+      "posted_at": "2026-12-30T11:09:13.986369",
+      "platform": "instagram"
+    },
     {
       "product_id": "3256812218631392",
       "title": "Resistance Band Fitness FlareFox High-elasticity Ring-shaped Resistance Band Leg Squat Resistance Band Fitness Agility T",
@@ -589,18 +601,6 @@
       "niche": "fashion_accessories",
       "posted_at": "2026-12-26T12:57:01.195936",
       "platform": "telegram"
-    },
-    {
-      "product_id": "3256807328429372",
-      "title": "Vacuum Storage Bags 5 Pack Vacuum Storage Bags, Space Saver Bags Compression for Comforters and Blankets, Sealer Clothes",
-      "price": 4.89,
-      "original_price": 4.89,
-      "discount_percent": 0.0,
-      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sd0bad885d7e14ad4bdf5317e138c3628G.jpg",
-      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256807328429372.html",
-      "niche": "home_smart",
-      "posted_at": "2026-12-26T11:09:09.633604",
-      "platform": "instagram"
     }
   ]
 }
