@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-30T07:08:16.215686",
+  "updated_at": "2026-12-30T09:10:01.255754",
   "channel": "@TopDealsGadgetss",
   "products": [
+    {
+      "product_id": "3256812483321634",
+      "title": "Hanging Cap Storage Rack With 8 Clips Multifunctional Hat Organizer Gray Black For Home Wardrobe Closet Baseball Cap Hol",
+      "price": 3.29,
+      "original_price": 3.29,
+      "discount_percent": 0.0,
+      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sbc6bbab1aca6415ea1c49076089d216co.jpg",
+      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256812483321634.html",
+      "niche": "home_smart",
+      "posted_at": "2026-12-30T09:10:01.255699",
+      "platform": "telegram"
+    },
     {
       "product_id": "3256808560877369",
       "title": "Accessories Usb Card Reader 6 in 1 Multifunction Usb 3.0 Card Reader U Disk Flash Drive Memory Card Reading Adapter Phon",
@@ -588,18 +600,6 @@
       "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256804883179042.html",
       "niche": "fitness_health",
       "posted_at": "2026-12-26T10:57:01.041285",
-      "platform": "telegram"
-    },
-    {
-      "product_id": "3256809302476402",
-      "title": "Laundry Pod Organizer Box Laundry Pod Holder with Lid Laundry Pod Container,Sealed and Automatic Pop-Up, Large Capacity ",
-      "price": 9.85,
-      "original_price": 9.85,
-      "discount_percent": 0.0,
-      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sbd8ffcc7e51148d6889bdf7c71ebd6333.jpg",
-      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256809302476402.html",
-      "niche": "home_smart",
-      "posted_at": "2026-12-26T09:10:01.250416",
       "platform": "telegram"
     }
   ]
