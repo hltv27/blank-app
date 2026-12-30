@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-30T18:00:49.844031",
+  "updated_at": "2026-12-30T18:59:01.112021",
   "channel": "@TopDealsGadgetss",
   "products": [
+    {
+      "product_id": "3256812845280522",
+      "title": "Multi-Functional Four-Tube Pedal Tensioner Yoga Elastic Band Home Fitness Equipment Abdominal Strengthening Tension Rope",
+      "price": 5.39,
+      "original_price": 5.39,
+      "discount_percent": 0.0,
+      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/S1aa25acf261b4d5d90afa1a09be5a8948.jpg",
+      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256812845280522.html",
+      "niche": "fitness_health",
+      "posted_at": "2026-12-30T18:59:01.111969",
+      "platform": "telegram"
+    },
     {
       "product_id": "3256812792281908",
       "title": "2‑in‑1 Type‑C Male to Female Adapter,360°Rotatable Foldable Phone Stand,Fast Charging for Gaming Phone,Black Orange With",
@@ -589,18 +601,6 @@
       "niche": "fashion_accessories",
       "posted_at": "2026-12-26T20:55:01.146577",
       "platform": "telegram"
-    },
-    {
-      "product_id": "3256808641198324",
-      "title": "Classic Luxury Business Men's Steel Strap Square Roman Scale Rhinestone Quartz Watch Lesiure Male Wristwatch Relogio Mas",
-      "price": 1.09,
-      "original_price": 1.09,
-      "discount_percent": 0.0,
-      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/S9d076c54c2b047b48a73564e4860106bk.jpeg",
-      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256808641198324.html",
-      "niche": "fashion_accessories",
-      "posted_at": "2026-12-26T19:03:19.168575",
-      "platform": "instagram"
     }
   ]
 }
