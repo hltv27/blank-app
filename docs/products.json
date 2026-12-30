@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-30T14:51:14.799493",
+  "updated_at": "2026-12-30T15:10:01.467823",
   "channel": "@TopDealsGadgetss",
   "products": [
+    {
+      "product_id": "3256809505353445",
+      "title": "Accessories MagSafe Holder Flymile Magnetic Phone Holder Carabiner Mount for Iphone Duo 18 Pro Max 17 16 15 Accessories ",
+      "price": 28.33,
+      "original_price": 28.33,
+      "discount_percent": 0.0,
+      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/S3a1d447af4db4b6a9c680b7c73f59f80k.jpg",
+      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256809505353445.html",
+      "niche": "tech_gadgets",
+      "posted_at": "2026-12-30T15:10:01.467765",
+      "platform": "telegram"
+    },
     {
       "product_id": "3256812780715900",
       "title": "4PCSResistance Bands Set,Heavy Duty Pull Up Assistance Bands,Long Loop Exercise Bands for Strength Training,Home Gym Wor",
@@ -588,18 +600,6 @@
       "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256812512229757.html",
       "niche": "home_smart",
       "posted_at": "2026-12-26T17:10:01.221095",
-      "platform": "telegram"
-    },
-    {
-      "product_id": "3256811844259149",
-      "title": "Phone Repair Tool Kit Professional Mobile Phone Repair Tool Kit, Precision Screwdriver Set for iPhone Android, Multi-Fun",
-      "price": 4.15,
-      "original_price": 4.15,
-      "discount_percent": 0.0,
-      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sa53e71e996054fffbe8fcbca1b692d900.jpg",
-      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256811844259149.html",
-      "niche": "tech_gadgets",
-      "posted_at": "2026-12-26T15:10:01.478821",
       "platform": "telegram"
     }
   ]
