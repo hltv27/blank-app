@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-30T12:57:01.446579",
+  "updated_at": "2026-12-30T14:51:14.799493",
   "channel": "@TopDealsGadgetss",
   "products": [
+    {
+      "product_id": "3256812780715900",
+      "title": "4PCSResistance Bands Set,Heavy Duty Pull Up Assistance Bands,Long Loop Exercise Bands for Strength Training,Home Gym Wor",
+      "price": 20.05,
+      "original_price": 20.05,
+      "discount_percent": 0.0,
+      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/S9ba35695f2b24066ad7a098fd72b397dN.jpeg",
+      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256812780715900.html",
+      "niche": "fitness_health",
+      "posted_at": "2026-12-30T14:51:14.799426",
+      "platform": "instagram"
+    },
     {
       "product_id": "3256807545417906",
       "title": "Fashion Men's Watches Date High-end Luxury Casual Sport Clock Classic Business Quartz Male Stainless Steel Wristwatches",
@@ -589,18 +601,6 @@
       "niche": "tech_gadgets",
       "posted_at": "2026-12-26T15:10:01.478821",
       "platform": "telegram"
-    },
-    {
-      "product_id": "3256812486593535",
-      "title": "Resistance Bands Exercise New Resistance Bands, Pull Up Assistance Bands, Exercise Bands for Men or Women Home Fitness, ",
-      "price": 3.55,
-      "original_price": 3.55,
-      "discount_percent": 0.0,
-      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/S3615fe6fd3404be98b298350b962ffeao.png",
-      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256812486593535.html",
-      "niche": "fitness_health",
-      "posted_at": "2026-12-26T14:51:22.583850",
-      "platform": "instagram"
     }
   ]
 }
