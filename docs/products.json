@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-30T19:03:14.889114",
+  "updated_at": "2026-12-30T20:55:01.572909",
   "channel": "@TopDealsGadgetss",
   "products": [
+    {
+      "product_id": "3256806253545033",
+      "title": "Watch OLEVS Men Luxury OLEVS Top Original Men Quartz Watch Green Waterproof Watch for Men Stainless Steel Quartz Men Lux",
+      "price": 22.15,
+      "original_price": 22.15,
+      "discount_percent": 0.0,
+      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sfbe4793e05104a489eeea865233f312fB.png",
+      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256806253545033.html",
+      "niche": "fashion_accessories",
+      "posted_at": "2026-12-30T20:55:01.572848",
+      "platform": "telegram"
+    },
     {
       "product_id": "3256812432821535",
       "title": "Watch Men's Field TPW 2026 Luminous 38mm Men's Field Watch Easy Read Fabric Strap 24hr Display Date Day Function Quartz ",
@@ -589,18 +601,6 @@
       "niche": "tech_gadgets",
       "posted_at": "2026-12-27T07:08:22.690856",
       "platform": "instagram"
-    },
-    {
-      "product_id": "3256809663455738",
-      "title": "Mobile Phone Lanyard Luxury Braided Wrist Mobile Phone Lanyard Hand-held Pendant Anti-fall Multifunctional Wristband",
-      "price": 1.51,
-      "original_price": 1.51,
-      "discount_percent": 0.0,
-      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/S4372957e47434c58bfd158b2715742fay.jpg",
-      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256809663455738.html",
-      "niche": "tech_gadgets",
-      "posted_at": "2026-12-27T07:00:01.408400",
-      "platform": "telegram"
     }
   ]
 }
