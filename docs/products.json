@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-31T14:51:18.127847",
+  "updated_at": "2026-12-31T15:10:01.274047",
   "channel": "@TopDealsGadgetss",
   "products": [
+    {
+      "product_id": "3256812879988539",
+      "title": "1/2/3Pcs Type C Phone Charging Bracket Adapter 240W Fast Charging Otg Type-C Male to Usb-C Female Converter with Foldabl",
+      "price": 1.39,
+      "original_price": 1.39,
+      "discount_percent": 0.0,
+      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/S7e19cc6f1b4d4855bbe48c0703011f5dI.jpg",
+      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256812879988539.html",
+      "niche": "tech_gadgets",
+      "posted_at": "2026-12-31T15:10:01.273985",
+      "platform": "telegram"
+    },
     {
       "product_id": "3256813077312617",
       "title": "5pc fitness resistance ring, TPE material slimming leg and hip fitness equipment, colorful elastic band yoga supplies, e",
@@ -589,18 +601,6 @@
       "niche": "home_smart",
       "posted_at": "2026-12-27T18:00:52.471214",
       "platform": "instagram"
-    },
-    {
-      "product_id": "3256809458551370",
-      "title": "1-12Pcs Multifunctional Belt Organizer Hanging Tie Rack Belt Hanger Clothes Rack Organizer Tie Rack Home Closet Organize",
-      "price": 3.69,
-      "original_price": 3.69,
-      "discount_percent": 0.0,
-      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/S9a4cded5152e4cff99b7711ee510a385k.jpg",
-      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256809458551370.html",
-      "niche": "home_smart",
-      "posted_at": "2026-12-27T17:10:01.271162",
-      "platform": "telegram"
     }
   ]
 }
