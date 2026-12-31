@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-31T19:03:17.018168",
+  "updated_at": "2026-12-31T20:55:01.261645",
   "channel": "@TopDealsGadgetss",
   "products": [
+    {
+      "product_id": "3256810086277832",
+      "title": "Watch Men's Automatic IX&DAO 2026 New 37mm Warrior Men's Automatic Mechanical Watch PT5000 Movement Sapphire Stainless S",
+      "price": 381.89,
+      "original_price": 381.89,
+      "discount_percent": 0.0,
+      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/S6fae96ae4aee46298361b513e22d821fv.jpg",
+      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256810086277832.html",
+      "niche": "fashion_accessories",
+      "posted_at": "2026-12-31T20:55:01.261591",
+      "platform": "telegram"
+    },
     {
       "product_id": "3256807892663922",
       "title": "Classic Sports Watch for Men Multifunction Outdoor Electronic Watch Kids Student Military LED Digital Wristwatches Men's",
@@ -589,18 +601,6 @@
       "niche": "tech_gadgets",
       "posted_at": "2026-12-28T07:08:20.917959",
       "platform": "instagram"
-    },
-    {
-      "product_id": "3256805983514166",
-      "title": "Accessories iPhone 17 Pro Max Camera Lens Protector for iPhone 16 17 18 11 12 13 14 15 Pro Max Protector Camara iPhone 1",
-      "price": 2.06,
-      "original_price": 2.06,
-      "discount_percent": 0.0,
-      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sac53e23e448d4c56a5d657dcc85732c6y.jpg",
-      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256805983514166.html",
-      "niche": "tech_gadgets",
-      "posted_at": "2026-12-28T07:00:01.258594",
-      "platform": "telegram"
     }
   ]
 }
