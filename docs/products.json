@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-31T17:10:01.164556",
+  "updated_at": "2026-12-31T18:00:57.816998",
   "channel": "@TopDealsGadgetss",
   "products": [
+    {
+      "product_id": "3256810024202001",
+      "title": "Clothes Storage Organizer 1PC Wardrobe Clothes Storage Organizer Pants Sweater T-Shirt Storage Box Cabinet Drawer Organi",
+      "price": 6.85,
+      "original_price": 6.85,
+      "discount_percent": 0.0,
+      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/A50d9210b470441a19c9795c0422591b9d.png",
+      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256810024202001.html",
+      "niche": "home_smart",
+      "posted_at": "2026-12-31T18:00:57.816933",
+      "platform": "instagram"
+    },
     {
       "product_id": "3256811367380852",
       "title": "2/6PCS Wall Mounted Trash Bags Holder Garbage Bag Storage Box Organizer Plastic Bag Film Container Dispenser For Kitchen",
@@ -589,18 +601,6 @@
       "niche": "fashion_accessories",
       "posted_at": "2026-12-27T19:03:10.508575",
       "platform": "instagram"
-    },
-    {
-      "product_id": "3256810625420482",
-      "title": "Resistance Bands Set Professional-grade Resistance Bands Set Agility Training Muscle Training with Resistance Bands for ",
-      "price": 13.33,
-      "original_price": 13.33,
-      "discount_percent": 0.0,
-      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/S01d8965a5e5841a5934f436821e91e6cy.png",
-      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256810625420482.html",
-      "niche": "fitness_health",
-      "posted_at": "2026-12-27T18:59:01.151036",
-      "platform": "telegram"
     }
   ]
 }
