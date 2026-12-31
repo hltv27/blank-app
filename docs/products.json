@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-31T15:10:01.274047",
+  "updated_at": "2026-12-31T17:10:01.164556",
   "channel": "@TopDealsGadgetss",
   "products": [
+    {
+      "product_id": "3256811367380852",
+      "title": "2/6PCS Wall Mounted Trash Bags Holder Garbage Bag Storage Box Organizer Plastic Bag Film Container Dispenser For Kitchen",
+      "price": 2.59,
+      "original_price": 2.59,
+      "discount_percent": 0.0,
+      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sbcbbc063d519463c85b43d72cd37c63d4.jpg",
+      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256811367380852.html",
+      "niche": "home_smart",
+      "posted_at": "2026-12-31T17:10:01.164505",
+      "platform": "telegram"
+    },
     {
       "product_id": "3256812879988539",
       "title": "1/2/3Pcs Type C Phone Charging Bracket Adapter 240W Fast Charging Otg Type-C Male to Usb-C Female Converter with Foldabl",
@@ -589,18 +601,6 @@
       "niche": "fitness_health",
       "posted_at": "2026-12-27T18:59:01.151036",
       "platform": "telegram"
-    },
-    {
-      "product_id": "3256805885328498",
-      "title": "Double-Sided Adhesive Wall Hooks Hanger Strong Transparent Suction Cup Sucker Hooks Kitchen Bathroom Storage Plug Socket",
-      "price": 0.8,
-      "original_price": 0.8,
-      "discount_percent": 0.0,
-      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/S7576a098361744f5ac5fd916bb7dd6425.jpg",
-      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256805885328498.html",
-      "niche": "home_smart",
-      "posted_at": "2026-12-27T18:00:52.471214",
-      "platform": "instagram"
     }
   ]
 }
