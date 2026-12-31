@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-31T12:57:01.615825",
+  "updated_at": "2026-12-31T14:51:18.127847",
   "channel": "@TopDealsGadgetss",
   "products": [
+    {
+      "product_id": "3256813077312617",
+      "title": "5pc fitness resistance ring, TPE material slimming leg and hip fitness equipment, colorful elastic band yoga supplies, e",
+      "price": 4.75,
+      "original_price": 4.75,
+      "discount_percent": 0.0,
+      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/S9ee475fa67044d1398d64dbf19eff51av.jpg",
+      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256813077312617.html",
+      "niche": "fitness_health",
+      "posted_at": "2026-12-31T14:51:18.127793",
+      "platform": "instagram"
+    },
     {
       "product_id": "3256812480528345",
       "title": "Watch Life Waterproof Sport Smart Sport Smartwatch HD Fitness Monitor Smart Watch Bluetooth Call Music Message Notificat",
@@ -588,18 +600,6 @@
       "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256809458551370.html",
       "niche": "home_smart",
       "posted_at": "2026-12-27T17:10:01.271162",
-      "platform": "telegram"
-    },
-    {
-      "product_id": "3256807544563889",
-      "title": "Car Phone Holder Mount Joyroom Car Phone Holder Mount 360° Widest View Universal Handsfree Auto Air Vent Flexible Long A",
-      "price": 10.04,
-      "original_price": 10.04,
-      "discount_percent": 0.0,
-      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/S7f04c4cbb9864009a0edea9f8f11f139h.jpg",
-      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256807544563889.html",
-      "niche": "tech_gadgets",
-      "posted_at": "2026-12-27T15:10:01.197771",
       "platform": "telegram"
     }
   ]
