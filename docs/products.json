@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-31T11:09:19.577458",
+  "updated_at": "2026-12-31T12:57:01.615825",
   "channel": "@TopDealsGadgetss",
   "products": [
+    {
+      "product_id": "3256812480528345",
+      "title": "Watch Life Waterproof Sport Smart Sport Smartwatch HD Fitness Monitor Smart Watch Bluetooth Call Music Message Notificat",
+      "price": 7.25,
+      "original_price": 7.25,
+      "discount_percent": 0.0,
+      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/S69613373d05c4c90b0bb69de31ab2312A.png",
+      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256812480528345.html",
+      "niche": "fashion_accessories",
+      "posted_at": "2026-12-31T12:57:01.615772",
+      "platform": "telegram"
+    },
     {
       "product_id": "3256812800885208",
       "title": "Space‑Saving 8‑Tier Adjustable Pot Rack Organizer Durable Metal Holder for Pots Pans Lids Kitchen Countertop Cookware St",
@@ -589,18 +601,6 @@
       "niche": "tech_gadgets",
       "posted_at": "2026-12-27T15:10:01.197771",
       "platform": "telegram"
-    },
-    {
-      "product_id": "3256812724144823",
-      "title": "4 foot pedal resistance bands, sit up assistant, portable home fitness equipment for abdominal and leg exercises. Resist",
-      "price": 5.25,
-      "original_price": 5.25,
-      "discount_percent": 0.0,
-      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/S00508bd65cec49d392c5c07d740e556co.jpg",
-      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256812724144823.html",
-      "niche": "fitness_health",
-      "posted_at": "2026-12-27T14:51:20.439590",
-      "platform": "instagram"
     }
   ]
 }
