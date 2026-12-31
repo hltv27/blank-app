@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-31T10:57:01.194430",
+  "updated_at": "2026-12-31T11:09:19.577458",
   "channel": "@TopDealsGadgetss",
   "products": [
+    {
+      "product_id": "3256812800885208",
+      "title": "Space‑Saving 8‑Tier Adjustable Pot Rack Organizer Durable Metal Holder for Pots Pans Lids Kitchen Countertop Cookware St",
+      "price": 12.22,
+      "original_price": 12.22,
+      "discount_percent": 0.0,
+      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/S09756c3b5910489b8d935d81dcb55539q.jpg",
+      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256812800885208.html",
+      "niche": "home_smart",
+      "posted_at": "2026-12-31T11:09:19.577413",
+      "platform": "instagram"
+    },
     {
       "product_id": "3256810340218409",
       "title": "Resistance Bands Elastic 5pcs/set Resistance Bands for Working Out, Elastic Exercice Loop Bands,Starter Set of Stretch f",
@@ -589,18 +601,6 @@
       "niche": "fitness_health",
       "posted_at": "2026-12-27T14:51:20.439590",
       "platform": "instagram"
-    },
-    {
-      "product_id": "3256803032388735",
-      "title": "Relogio Masculino CURREN Hot Fashion Mens Watches Top Brand Luxury Wrist Watch Quartz Clock Watch Men Waterproof Chronog",
-      "price": 21.04,
-      "original_price": 21.04,
-      "discount_percent": 0.0,
-      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/S79d083fbcba14555b25292b26f210dd5u.jpg",
-      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256803032388735.html",
-      "niche": "fashion_accessories",
-      "posted_at": "2026-12-27T12:57:01.125647",
-      "platform": "telegram"
     }
   ]
 }
