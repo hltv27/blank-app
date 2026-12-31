@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-31T07:00:01.279854",
+  "updated_at": "2026-12-31T07:08:19.148426",
   "channel": "@TopDealsGadgetss",
   "products": [
+    {
+      "product_id": "3256813088250069",
+      "title": "Silicone Suction Phone Holder Mat Multifunctional Suction Cup Wall Stand Multifunctional Suction Cup Wall Sta…Square Ant",
+      "price": 1.65,
+      "original_price": 1.65,
+      "discount_percent": 0.0,
+      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/S7c18bf82f60641e58be3a91ac613796dK.jpg",
+      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256813088250069.html",
+      "niche": "tech_gadgets",
+      "posted_at": "2026-12-31T07:08:19.148379",
+      "platform": "instagram"
+    },
     {
       "product_id": "3256812740775552",
       "title": "360° Rotating Super-Fast Charging Bracket with Detachable 100W Data Cable Converter Foldable Phone Stand for All Type-C ",
@@ -588,18 +600,6 @@
       "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256810253156252.html",
       "niche": "fitness_health",
       "posted_at": "2026-12-27T10:57:01.074879",
-      "platform": "telegram"
-    },
-    {
-      "product_id": "3256809183412159",
-      "title": "1pc Noodles Sealed Can Food Storage Spaghetti Noodle Pasta Container With Locking Lid Food Grade Plastic Kitchen Storage",
-      "price": 4.15,
-      "original_price": 4.15,
-      "discount_percent": 0.0,
-      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sd614995d702a412e9f5e6eb25dfde955s.jpg",
-      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256809183412159.html",
-      "niche": "home_smart",
-      "posted_at": "2026-12-27T09:10:01.360211",
       "platform": "telegram"
     }
   ]
