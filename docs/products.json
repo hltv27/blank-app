@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-31T07:08:19.148426",
+  "updated_at": "2026-12-31T09:10:01.102106",
   "channel": "@TopDealsGadgetss",
   "products": [
+    {
+      "product_id": "3256810277956657",
+      "title": "Dust-proof Cap Storage Box 1pc Dust-proof Baseball Cap Storage Box Foldable Fabric Closet Organizer with Zipper Stackabl",
+      "price": 6.79,
+      "original_price": 6.79,
+      "discount_percent": 0.0,
+      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sd4409382066e44a2b8c76653ffcd5559J.jpg",
+      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256810277956657.html",
+      "niche": "home_smart",
+      "posted_at": "2026-12-31T09:10:01.102047",
+      "platform": "telegram"
+    },
     {
       "product_id": "3256813088250069",
       "title": "Silicone Suction Phone Holder Mat Multifunctional Suction Cup Wall Stand Multifunctional Suction Cup Wall Sta…Square Ant",
@@ -589,18 +601,6 @@
       "niche": "home_smart",
       "posted_at": "2026-12-27T11:09:21.482241",
       "platform": "instagram"
-    },
-    {
-      "product_id": "3256810253156252",
-      "title": "Resistance Bands for Working Out Exercise Bands Physical Therapy Outdoor Fitness Training Pilates Home Gym Stretch Elast",
-      "price": 2.07,
-      "original_price": 2.07,
-      "discount_percent": 0.0,
-      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/S00b85f93d2c042f0a548e1ee433f7cccS.jpg",
-      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256810253156252.html",
-      "niche": "fitness_health",
-      "posted_at": "2026-12-27T10:57:01.074879",
-      "platform": "telegram"
     }
   ]
 }
