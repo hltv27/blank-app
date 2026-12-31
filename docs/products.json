@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-31T18:00:57.816998",
+  "updated_at": "2026-12-31T18:59:01.402573",
   "channel": "@TopDealsGadgetss",
   "products": [
+    {
+      "product_id": "3256812800343883",
+      "title": "Strength Heavy Duty Resistance Stretch Loop Bands for Powerlifting Workout Exercise and Assisted Pull Ups",
+      "price": 25.69,
+      "original_price": 25.69,
+      "discount_percent": 0.0,
+      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sa3d6138f347243a092a0e05500fcc5b19.jpg",
+      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256812800343883.html",
+      "niche": "fitness_health",
+      "posted_at": "2026-12-31T18:59:01.402527",
+      "platform": "telegram"
+    },
     {
       "product_id": "3256810024202001",
       "title": "Clothes Storage Organizer 1PC Wardrobe Clothes Storage Organizer Pants Sweater T-Shirt Storage Box Cabinet Drawer Organi",
@@ -589,18 +601,6 @@
       "niche": "fashion_accessories",
       "posted_at": "2026-12-27T20:55:01.489429",
       "platform": "telegram"
-    },
-    {
-      "product_id": "3256808302507651",
-      "title": "OLEVS 5885 Man Watch Original Brand Waterproof Quartz Watch Stainless Steel Strap Automatic Date Mens Gifts Watches For ",
-      "price": 28.89,
-      "original_price": 28.89,
-      "discount_percent": 0.0,
-      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/S6468852717c94bb49f7f2383d119cab4c.png",
-      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256808302507651.html",
-      "niche": "fashion_accessories",
-      "posted_at": "2026-12-27T19:03:10.508575",
-      "platform": "instagram"
     }
   ]
 }
