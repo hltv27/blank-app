@@ -1,7 +1,19 @@
 {
-  "updated_at": "2027-01-01T07:00:02.287984",
+  "updated_at": "2027-01-01T07:08:19.027379",
   "channel": "@TopDealsGadgetss",
   "products": [
+    {
+      "product_id": "3256813368955111",
+      "title": "90 Degree USB Type C Cable 100W Quick Charging Data Transfer Cables Portable Right Angle USB-C Wire for IPhone Samsung X",
+      "price": 1.78,
+      "original_price": 1.78,
+      "discount_percent": 0.0,
+      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/S091c9d78253a446783f224c08962a51er.jpg",
+      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256813368955111.html",
+      "niche": "tech_gadgets",
+      "posted_at": "2027-01-01T07:08:19.027334",
+      "platform": "instagram"
+    },
     {
       "product_id": "3256812556733813",
       "title": "Magnetic Car Phone Holder Mount for MagSafe, Strong Magnet Suction Cup Dashboard Stand, 360 Degree Adjustable Foldable S",
@@ -588,18 +600,6 @@
       "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256812509646886.html",
       "niche": "fitness_health",
       "posted_at": "2026-12-28T10:57:01.366169",
-      "platform": "telegram"
-    },
-    {
-      "product_id": "3256807060472961",
-      "title": "5 Layers Non-slip Clothes Hangers 5 Layers Multi-functional Clothes Hangers Non-slip Pant Storage Rack Cloth Rack with M",
-      "price": 4.02,
-      "original_price": 4.02,
-      "discount_percent": 0.0,
-      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sc3297d184d974fbd80c7fbcbae150090G.png",
-      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256807060472961.html",
-      "niche": "home_smart",
-      "posted_at": "2026-12-28T09:10:01.523253",
       "platform": "telegram"
     }
   ]
