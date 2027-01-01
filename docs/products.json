@@ -1,7 +1,19 @@
 {
-  "updated_at": "2027-01-01T18:59:01.125285",
+  "updated_at": "2027-01-01T19:03:11.291116",
   "channel": "@TopDealsGadgetss",
   "products": [
+    {
+      "product_id": "3256807849266038",
+      "title": "20Pcs Braided Leather Bracelets for Men Women Wrap Wood Beads Cuff Bracelet Hemp Cords Ethnic Tribal Handmade Wrap Wrist",
+      "price": 0.99,
+      "original_price": 0.99,
+      "discount_percent": 0.0,
+      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/S81f40ab567424b109b7f81b1cb8a00fcD.jpg",
+      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256807849266038.html",
+      "niche": "fashion_accessories",
+      "posted_at": "2027-01-01T19:03:11.291062",
+      "platform": "instagram"
+    },
     {
       "product_id": "3256806718245799",
       "title": "M7 Smart Band Watch Men Women Silicone Heart Rate Smart Band Varied Dial Fitness Tracker Fitness Sport Bracelet For Andr",
@@ -588,18 +600,6 @@
       "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256809418756594.html",
       "niche": "tech_gadgets",
       "posted_at": "2026-12-29T07:00:01.355553",
-      "platform": "telegram"
-    },
-    {
-      "product_id": "3256813102496081",
-      "title": "POEDAGAR High Quality Watch Luxury Creative Watches For Men Waterproof Fashion Man Wristwatch Business Stainless Steel M",
-      "price": 22.69,
-      "original_price": 22.69,
-      "discount_percent": 0.0,
-      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/S1f88fe68cfb24cf88b667c8553451d07U.jpg",
-      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256813102496081.html",
-      "niche": "fashion_accessories",
-      "posted_at": "2026-12-28T20:55:01.248264",
       "platform": "telegram"
     }
   ]
