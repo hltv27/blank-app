@@ -1,7 +1,19 @@
 {
-  "updated_at": "2027-01-01T19:03:11.291116",
+  "updated_at": "2027-01-01T20:55:00.986031",
   "channel": "@TopDealsGadgetss",
   "products": [
+    {
+      "product_id": "3256806780115615",
+      "title": "Luxury LED Digital Watch for Men Stainless Steel Men's Electronic Wristwatch Simple Business Gold Sliver Mens Watch Relo",
+      "price": 1.09,
+      "original_price": 1.09,
+      "discount_percent": 0.0,
+      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sbd4da00d25bd4538998f98720e929a57F.jpg",
+      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256806780115615.html",
+      "niche": "fashion_accessories",
+      "posted_at": "2027-01-01T20:55:00.985974",
+      "platform": "telegram"
+    },
     {
       "product_id": "3256807849266038",
       "title": "20Pcs Braided Leather Bracelets for Men Women Wrap Wood Beads Cuff Bracelet Hemp Cords Ethnic Tribal Handmade Wrap Wrist",
@@ -589,18 +601,6 @@
       "niche": "tech_gadgets",
       "posted_at": "2026-12-29T07:08:20.110775",
       "platform": "instagram"
-    },
-    {
-      "product_id": "3256809418756594",
-      "title": "Universal Adjustable Mobile Phone Lanyard Short Wrist Strap with Self-locking Anti-drop Design Durable Polyester Phone S",
-      "price": 2.52,
-      "original_price": 2.52,
-      "discount_percent": 0.0,
-      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/S43dcc418db654370be69522a2b5ed84fl.jpg",
-      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256809418756594.html",
-      "niche": "tech_gadgets",
-      "posted_at": "2026-12-29T07:00:01.355553",
-      "platform": "telegram"
     }
   ]
 }
