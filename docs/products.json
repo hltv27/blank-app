@@ -1,7 +1,19 @@
 {
-  "updated_at": "2027-01-01T11:09:20.271259",
+  "updated_at": "2027-01-01T12:57:01.523972",
   "channel": "@TopDealsGadgetss",
   "products": [
+    {
+      "product_id": "3256810301046696",
+      "title": "Stainless Steel LED Digital Watches for Men Gold Sliver Luxury Electronic Watch Fashion Business Mens Watch Relogios Mas",
+      "price": 1.09,
+      "original_price": 1.09,
+      "discount_percent": 0.0,
+      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/Saf820e63e438411aaec30318eeb61f84h.jpg",
+      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256810301046696.html",
+      "niche": "fashion_accessories",
+      "posted_at": "2027-01-01T12:57:01.523888",
+      "platform": "telegram"
+    },
     {
       "product_id": "3256807500809507",
       "title": "201 Stainless Steel Hook Free Punching Double S-Shape Hook Kitchen Bathroom Cabinet Door Back Type Coat Towel Storage Ha",
@@ -589,18 +601,6 @@
       "niche": "tech_gadgets",
       "posted_at": "2026-12-28T15:10:01.351140",
       "platform": "telegram"
-    },
-    {
-      "product_id": "3256812477768275",
-      "title": "5-Piece Resistance Band Set with Door Anchor for Men and Women, Assisted Pull-Up Bands for Exercise Stretching and Muscl",
-      "price": 14.49,
-      "original_price": 14.49,
-      "discount_percent": 0.0,
-      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/S7c4afb705ce34b45a5db79c4ed787f245.jpg",
-      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256812477768275.html",
-      "niche": "fitness_health",
-      "posted_at": "2026-12-28T14:51:15.997386",
-      "platform": "instagram"
     }
   ]
 }
