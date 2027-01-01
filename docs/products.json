@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-31T20:55:01.261645",
+  "updated_at": "2027-01-01T07:00:02.287984",
   "channel": "@TopDealsGadgetss",
   "products": [
+    {
+      "product_id": "3256812556733813",
+      "title": "Magnetic Car Phone Holder Mount for MagSafe, Strong Magnet Suction Cup Dashboard Stand, 360 Degree Adjustable Foldable S",
+      "price": 6.89,
+      "original_price": 6.89,
+      "discount_percent": 0.0,
+      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/S581248b9d8694896ac48014183387d628.jpg",
+      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256812556733813.html",
+      "niche": "tech_gadgets",
+      "posted_at": "2027-01-01T07:00:02.287908",
+      "platform": "telegram"
+    },
     {
       "product_id": "3256810086277832",
       "title": "Watch Men's Automatic IX&DAO 2026 New 37mm Warrior Men's Automatic Mechanical Watch PT5000 Movement Sapphire Stainless S",
@@ -589,18 +601,6 @@
       "niche": "home_smart",
       "posted_at": "2026-12-28T09:10:01.523253",
       "platform": "telegram"
-    },
-    {
-      "product_id": "3256809505249378",
-      "title": "Smartphone Auto Clicker For Screen Auto Clicker For Smart Phone Apps Video Live Streaming Gadget Smartphone Game Screen ",
-      "price": 6.45,
-      "original_price": 6.45,
-      "discount_percent": 0.0,
-      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/Se073a161138641499d7a9892dd2f97bed.jpg",
-      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256809505249378.html",
-      "niche": "tech_gadgets",
-      "posted_at": "2026-12-28T07:08:20.917959",
-      "platform": "instagram"
     }
   ]
 }
