@@ -1,7 +1,19 @@
 {
-  "updated_at": "2027-01-01T07:08:19.027379",
+  "updated_at": "2027-01-01T09:10:01.188969",
   "channel": "@TopDealsGadgetss",
   "products": [
+    {
+      "product_id": "3256809997872365",
+      "title": "2/6PCS Wall Mounted Trash Bags Holder Garbage Bag Storage Box Organizer Plastic Bag Film Container Dispenser For Kitchen",
+      "price": 1.09,
+      "original_price": 1.09,
+      "discount_percent": 0.0,
+      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/S7af94d8c02f64935a3a90cf7d8d772b9V.jpeg",
+      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256809997872365.html",
+      "niche": "home_smart",
+      "posted_at": "2027-01-01T09:10:01.188869",
+      "platform": "telegram"
+    },
     {
       "product_id": "3256813368955111",
       "title": "90 Degree USB Type C Cable 100W Quick Charging Data Transfer Cables Portable Right Angle USB-C Wire for IPhone Samsung X",
@@ -589,18 +601,6 @@
       "niche": "home_smart",
       "posted_at": "2026-12-28T11:09:20.248251",
       "platform": "instagram"
-    },
-    {
-      "product_id": "3256812509646886",
-      "title": "Resistance Bands 5Pcs/11Pcs Resistance Bands and Accessory Sets, Pull Up Assistance Bands, Exercise Bands for Men and Wo",
-      "price": 14.25,
-      "original_price": 14.25,
-      "discount_percent": 0.0,
-      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sbd8db5cf32cf4581bc5782061dd20e6b6.png",
-      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256812509646886.html",
-      "niche": "fitness_health",
-      "posted_at": "2026-12-28T10:57:01.366169",
-      "platform": "telegram"
     }
   ]
 }
