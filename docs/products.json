@@ -1,7 +1,19 @@
 {
-  "updated_at": "2027-01-01T09:10:01.188969",
+  "updated_at": "2027-01-01T10:57:01.017081",
   "channel": "@TopDealsGadgetss",
   "products": [
+    {
+      "product_id": "3256810379054050",
+      "title": "Resistance Band Training 7 Levels Heavy-Duty Resistance Band Agility Training Workout Gym Equipment Yoga Pilates Accesso",
+      "price": 1.09,
+      "original_price": 1.09,
+      "discount_percent": 0.0,
+      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sda5381cec3034cc291ce89f2a2a858c8e.png",
+      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256810379054050.html",
+      "niche": "fitness_health",
+      "posted_at": "2027-01-01T10:57:01.017006",
+      "platform": "telegram"
+    },
     {
       "product_id": "3256809997872365",
       "title": "2/6PCS Wall Mounted Trash Bags Holder Garbage Bag Storage Box Organizer Plastic Bag Film Container Dispenser For Kitchen",
@@ -589,18 +601,6 @@
       "niche": "fashion_accessories",
       "posted_at": "2026-12-28T12:57:01.264568",
       "platform": "telegram"
-    },
-    {
-      "product_id": "3256810137184338",
-      "title": "Adjustable Drawer Organizers 6/8/10/12-Pack Adjustable Drawer Organizers, Clear Expandable Dresser Organizers for Storin",
-      "price": 17.19,
-      "original_price": 17.19,
-      "discount_percent": 0.0,
-      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/S4a5ddd53af154a52a5a5ce1170d8d0f5q.png",
-      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256810137184338.html",
-      "niche": "home_smart",
-      "posted_at": "2026-12-28T11:09:20.248251",
-      "platform": "instagram"
     }
   ]
 }
