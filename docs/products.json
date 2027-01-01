@@ -1,7 +1,19 @@
 {
-  "updated_at": "2027-01-01T10:57:01.017081",
+  "updated_at": "2027-01-01T11:09:20.271259",
   "channel": "@TopDealsGadgetss",
   "products": [
+    {
+      "product_id": "3256807500809507",
+      "title": "201 Stainless Steel Hook Free Punching Double S-Shape Hook Kitchen Bathroom Cabinet Door Back Type Coat Towel Storage Ha",
+      "price": 1.09,
+      "original_price": 1.09,
+      "discount_percent": 0.0,
+      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/S793ce8966fe84fc19064ce3ce9dabc21j.jpg",
+      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256807500809507.html",
+      "niche": "home_smart",
+      "posted_at": "2027-01-01T11:09:20.271206",
+      "platform": "instagram"
+    },
     {
       "product_id": "3256810379054050",
       "title": "Resistance Band Training 7 Levels Heavy-Duty Resistance Band Agility Training Workout Gym Equipment Yoga Pilates Accesso",
@@ -589,18 +601,6 @@
       "niche": "fitness_health",
       "posted_at": "2026-12-28T14:51:15.997386",
       "platform": "instagram"
-    },
-    {
-      "product_id": "3256811843441089",
-      "title": "POEDAGAR Square Luxury Men Clock Waterproof Luminous Date Week Quartz Man Wristwatch Stainless Steel Fashion Men's Watch",
-      "price": 25.29,
-      "original_price": 25.29,
-      "discount_percent": 0.0,
-      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/Se322d3ffcf5f4ae892d86b3d6496a792y.png",
-      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256811843441089.html",
-      "niche": "fashion_accessories",
-      "posted_at": "2026-12-28T12:57:01.264568",
-      "platform": "telegram"
     }
   ]
 }
