@@ -1,7 +1,19 @@
 {
-  "updated_at": "2027-01-01T14:51:20.202156",
+  "updated_at": "2027-01-01T15:10:01.365225",
   "channel": "@TopDealsGadgetss",
   "products": [
+    {
+      "product_id": "3256811467716925",
+      "title": "MIni Power Bank 4500mAh Fast Charging 10W Portable Type-C External Battery Charger For Huawei Samsung iPhone Powerbank",
+      "price": 10.59,
+      "original_price": 10.59,
+      "discount_percent": 0.0,
+      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/S9be77e4d2a3a478bb1385a65d5f6724cA.jpg",
+      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256811467716925.html",
+      "niche": "tech_gadgets",
+      "posted_at": "2027-01-01T15:10:01.365165",
+      "platform": "telegram"
+    },
     {
       "product_id": "3256808490111340",
       "title": "New Sport Fitness Tracker Smart Bracelet Heart Rate Blood Pressure Monitor Pedometer Call Reminder Smartwatch Band for M",
@@ -588,18 +600,6 @@
       "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256810429966423.html",
       "niche": "fitness_health",
       "posted_at": "2026-12-28T18:59:01.071697",
-      "platform": "telegram"
-    },
-    {
-      "product_id": "3256805996568251",
-      "title": "Punch-free Hanging Cup Holder Punch-free Double-row Hooks Kitchen Cupboard Under Shelf Mug Cup Hanger Hook Iron Hanging ",
-      "price": 6.36,
-      "original_price": 6.36,
-      "discount_percent": 0.0,
-      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sf50375ac96614e4cba12bbf9fbc90cc9B.png",
-      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256805996568251.html",
-      "niche": "home_smart",
-      "posted_at": "2026-12-28T17:10:02.115913",
       "platform": "telegram"
     }
   ]
