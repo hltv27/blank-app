@@ -1,7 +1,19 @@
 {
-  "updated_at": "2027-01-01T17:10:01.070135",
+  "updated_at": "2027-01-01T18:59:01.125285",
   "channel": "@TopDealsGadgetss",
   "products": [
+    {
+      "product_id": "3256806718245799",
+      "title": "M7 Smart Band Watch Men Women Silicone Heart Rate Smart Band Varied Dial Fitness Tracker Fitness Sport Bracelet For Andr",
+      "price": 0.99,
+      "original_price": 0.99,
+      "discount_percent": 0.0,
+      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/S9f34473722324a2e8c3f210634e1e626u.jpg",
+      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256806718245799.html",
+      "niche": "fitness_health",
+      "posted_at": "2027-01-01T18:59:01.125214",
+      "platform": "telegram"
+    },
     {
       "product_id": "3256808069783476",
       "title": "Transparent Data Cable Organizer Case Classification Dustproof Card Organizer with Lid Clutter Collection Box for Office",
@@ -589,18 +601,6 @@
       "niche": "fashion_accessories",
       "posted_at": "2026-12-28T20:55:01.248264",
       "platform": "telegram"
-    },
-    {
-      "product_id": "3256812227535001",
-      "title": "Men Women Smart Watch 2.01'' Waterproof Fitness Sport Watch Answer Call Sleep Sport Pedometer Information Alerts Smartwa",
-      "price": 6.39,
-      "original_price": 6.39,
-      "discount_percent": 0.0,
-      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/S97fcc099f145499c9c72e633d5621c2dg.jpg",
-      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256812227535001.html",
-      "niche": "fashion_accessories",
-      "posted_at": "2026-12-28T19:03:21.845108",
-      "platform": "instagram"
     }
   ]
 }
