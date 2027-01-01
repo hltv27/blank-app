@@ -1,7 +1,19 @@
 {
-  "updated_at": "2027-01-01T15:10:01.365225",
+  "updated_at": "2027-01-01T17:10:01.070135",
   "channel": "@TopDealsGadgetss",
   "products": [
+    {
+      "product_id": "3256808069783476",
+      "title": "Transparent Data Cable Organizer Case Classification Dustproof Card Organizer with Lid Clutter Collection Box for Office",
+      "price": 1.09,
+      "original_price": 1.09,
+      "discount_percent": 0.0,
+      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/S0a37902b08374645bbf6994e17d55da5e.jpg",
+      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256808069783476.html",
+      "niche": "home_smart",
+      "posted_at": "2027-01-01T17:10:01.070081",
+      "platform": "telegram"
+    },
     {
       "product_id": "3256811467716925",
       "title": "MIni Power Bank 4500mAh Fast Charging 10W Portable Type-C External Battery Charger For Huawei Samsung iPhone Powerbank",
@@ -589,18 +601,6 @@
       "niche": "fashion_accessories",
       "posted_at": "2026-12-28T19:03:21.845108",
       "platform": "instagram"
-    },
-    {
-      "product_id": "3256810429966423",
-      "title": "Resistance Bands Set Fitness Resistance Bands Set Pull-up Workout Assist Strap Yoga and Pilates Accessories Agility Trai",
-      "price": 21.85,
-      "original_price": 21.85,
-      "discount_percent": 0.0,
-      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/S804d6aa0b05045c4b545db679cc1d8d5h.png",
-      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256810429966423.html",
-      "niche": "fitness_health",
-      "posted_at": "2026-12-28T18:59:01.071697",
-      "platform": "telegram"
     }
   ]
 }
