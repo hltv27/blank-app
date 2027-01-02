@@ -1,7 +1,19 @@
 {
-  "updated_at": "2027-01-02T11:09:12.989600",
+  "updated_at": "2027-01-02T12:57:01.366645",
   "channel": "@TopDealsGadgetss",
   "products": [
+    {
+      "product_id": "3256808371521097",
+      "title": "Men Smart Watches Color Screen Bluetooth Woman Fitness Sport Bracelet Health Sleep Monitor Electronic Clock Smartwatch A",
+      "price": 3.63,
+      "original_price": 3.63,
+      "discount_percent": 0.0,
+      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/S60a2d34f6c7f4a91bbf8ac17cc518944e.jpg",
+      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256808371521097.html",
+      "niche": "fashion_accessories",
+      "posted_at": "2027-01-02T12:57:01.366578",
+      "platform": "telegram"
+    },
     {
       "product_id": "3256805988067008",
       "title": "Sports Bra Underwear Organizer Storage Box Panties Socks Storage Boxes Wardrobe Clothes Organizer Cabinet Drawers Separa",
@@ -589,18 +601,6 @@
       "niche": "tech_gadgets",
       "posted_at": "2026-12-29T15:10:01.264454",
       "platform": "telegram"
-    },
-    {
-      "product_id": "3256809923392254",
-      "title": "20~230lbs Heavy-Duty Resistance Band Agility Training Workout Gym Equipment Yoga Pilates Accessories Rubber Band Home Gy",
-      "price": 3.72,
-      "original_price": 3.72,
-      "discount_percent": 0.0,
-      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/S3bc178d222084bcd9cee722a03c4cc49Q.png",
-      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256809923392254.html",
-      "niche": "fitness_health",
-      "posted_at": "2026-12-29T14:51:20.030505",
-      "platform": "instagram"
     }
   ]
 }
