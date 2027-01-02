@@ -1,7 +1,19 @@
 {
-  "updated_at": "2027-01-02T09:10:01.199218",
+  "updated_at": "2027-01-02T10:57:01.213540",
   "channel": "@TopDealsGadgetss",
   "products": [
+    {
+      "product_id": "3256808520672935",
+      "title": "Resistance Stretch Strap WOSWEIR-Yoga Rally Home Stretching Resistance Strap for Beginners Ladies Body Fitness Latin Dan",
+      "price": 1.09,
+      "original_price": 1.09,
+      "discount_percent": 0.0,
+      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/Scce8392870da479096e1eed718be02bbH.jpg",
+      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256808520672935.html",
+      "niche": "fitness_health",
+      "posted_at": "2027-01-02T10:57:01.213451",
+      "platform": "telegram"
+    },
     {
       "product_id": "3256806869787703",
       "title": "Plastic Desktop Storage Box for Remote Controls Tissues Cosmetics Office Supplies Living Room Organization",
@@ -589,18 +601,6 @@
       "niche": "fashion_accessories",
       "posted_at": "2026-12-29T12:57:01.098552",
       "platform": "telegram"
-    },
-    {
-      "product_id": "3256811932277064",
-      "title": "4-Pack Non-Perforated Garbage Bag Storage Rack, Adjustable Spacing Kitchen Storage Rack, Suitable for Garbage Bags, Plas",
-      "price": 2.79,
-      "original_price": 2.79,
-      "discount_percent": 0.0,
-      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/Scdfc4801bf774f19916d0521fe417c95K.jpg",
-      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256811932277064.html",
-      "niche": "home_smart",
-      "posted_at": "2026-12-29T11:09:21.276987",
-      "platform": "instagram"
     }
   ]
 }
