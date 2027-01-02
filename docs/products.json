@@ -1,7 +1,19 @@
 {
-  "updated_at": "2027-01-02T18:59:00.983038",
+  "updated_at": "2027-01-02T19:03:15.639293",
   "channel": "@TopDealsGadgetss",
   "products": [
+    {
+      "product_id": "3256809536147617",
+      "title": "Full Diamond Roman Literal Steel Strip Watch with Starry Charm Business Quartz Watch Set",
+      "price": 1.09,
+      "original_price": 1.09,
+      "discount_percent": 0.0,
+      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/S401af0fb246b4e948d6d216caa54e991J.jpg",
+      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256809536147617.html",
+      "niche": "fashion_accessories",
+      "posted_at": "2027-01-02T19:03:15.639247",
+      "platform": "instagram"
+    },
     {
       "product_id": "3256811619930884",
       "title": "TPE Resistance Bands Set 5 Levels, Elastic Exercise Loops for Yoga Squat Arm Leg Glute Shaping, Home Gym Workout",
@@ -589,18 +601,6 @@
       "niche": "fashion_accessories",
       "posted_at": "2026-12-29T20:55:01.085207",
       "platform": "telegram"
-    },
-    {
-      "product_id": "3256803236709008",
-      "title": "Watches Chronograph PAGANI DESIGN 2026 New Men's Watches Top Luxury Quartz Watch For Men Auto Date Speed Chronograph AR ",
-      "price": 133.09,
-      "original_price": 133.09,
-      "discount_percent": 0.0,
-      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/S061e4dd110424fcd8ab50e988c3df741H.jpg",
-      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256803236709008.html",
-      "niche": "fashion_accessories",
-      "posted_at": "2026-12-29T19:03:14.337202",
-      "platform": "instagram"
     }
   ]
 }
