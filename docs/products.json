@@ -1,7 +1,19 @@
 {
-  "updated_at": "2027-01-01T20:55:00.986031",
+  "updated_at": "2027-01-02T07:00:01.135165",
   "channel": "@TopDealsGadgetss",
   "products": [
+    {
+      "product_id": "3256812800393519",
+      "title": "Car Phone Holder Car Air Vent Clip Mount Mobile Cell Stand Smartphone GPS Support For 4.7-6.7 Inch Mobile Devices",
+      "price": 1.09,
+      "original_price": 1.09,
+      "discount_percent": 0.0,
+      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sf701acca70e6477da759d3e65f667bcb5.jpg",
+      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256812800393519.html",
+      "niche": "tech_gadgets",
+      "posted_at": "2027-01-02T07:00:01.135106",
+      "platform": "telegram"
+    },
     {
       "product_id": "3256806780115615",
       "title": "Luxury LED Digital Watch for Men Stainless Steel Men's Electronic Wristwatch Simple Business Gold Sliver Mens Watch Relo",
@@ -589,18 +601,6 @@
       "niche": "home_smart",
       "posted_at": "2026-12-29T09:10:01.108498",
       "platform": "telegram"
-    },
-    {
-      "product_id": "3256806022825897",
-      "title": "2/4/6pcs Charging Port Anti-Dust Dust Plug for iPhone 14 Samsung Xiaomi Huawei USB Type-C Port Protector Silicone Dustpl",
-      "price": 1.94,
-      "original_price": 1.94,
-      "discount_percent": 0.0,
-      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sa68d4de9384f4b24b205a24a6f7dfb28g.jpg",
-      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256806022825897.html",
-      "niche": "tech_gadgets",
-      "posted_at": "2026-12-29T07:08:20.110775",
-      "platform": "instagram"
     }
   ]
 }
