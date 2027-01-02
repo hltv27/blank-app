@@ -1,7 +1,19 @@
 {
-  "updated_at": "2027-01-02T17:10:01.137326",
+  "updated_at": "2027-01-02T18:59:00.983038",
   "channel": "@TopDealsGadgetss",
   "products": [
+    {
+      "product_id": "3256811619930884",
+      "title": "TPE Resistance Bands Set 5 Levels, Elastic Exercise Loops for Yoga Squat Arm Leg Glute Shaping, Home Gym Workout",
+      "price": 10.5,
+      "original_price": 10.5,
+      "discount_percent": 0.0,
+      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/S7a43b9dd905e4e66bc9b5764d7250eebd.jpg",
+      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256811619930884.html",
+      "niche": "fitness_health",
+      "posted_at": "2027-01-02T18:59:00.983003",
+      "platform": "telegram"
+    },
     {
       "product_id": "3256805573096653",
       "title": "Multi-functional Wall-mounted Organizer for Remote Controls and Mobile Phones",
@@ -589,18 +601,6 @@
       "niche": "fashion_accessories",
       "posted_at": "2026-12-29T19:03:14.337202",
       "platform": "instagram"
-    },
-    {
-      "product_id": "3256806541263129",
-      "title": "Multi-functional Tension Rope One Tension Belt Fitness Training Equipment Elastic Rope Belt 11 Pcs Tensioner Set",
-      "price": 7.49,
-      "original_price": 7.49,
-      "discount_percent": 0.0,
-      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/S03de6226bbac410190dedaa28968ae6ar.jpg",
-      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256806541263129.html",
-      "niche": "fitness_health",
-      "posted_at": "2026-12-29T18:59:00.997320",
-      "platform": "telegram"
     }
   ]
 }
