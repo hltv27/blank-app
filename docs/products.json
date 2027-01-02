@@ -1,7 +1,19 @@
 {
-  "updated_at": "2027-01-02T14:51:15.634103",
+  "updated_at": "2027-01-02T15:10:01.020904",
   "channel": "@TopDealsGadgetss",
   "products": [
+    {
+      "product_id": "3256812469419367",
+      "title": "Adjustable Phone Holder Stand Portable Foldable Desktop Phone Support  Universal Cell Phone Stand for iPhone, Samsung",
+      "price": 1.09,
+      "original_price": 1.09,
+      "discount_percent": 0.0,
+      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sddfe5bfb89324fa7a66afe8570c4d720Y.jpg",
+      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256812469419367.html",
+      "niche": "tech_gadgets",
+      "posted_at": "2027-01-02T15:10:01.020855",
+      "platform": "telegram"
+    },
     {
       "product_id": "3256809395972032",
       "title": "WOSWEIR-Yoga Rally Home Stretching Resistance Strap for Beginners Ladies Body Fitness Latin Dance Stretch Strap",
@@ -589,18 +601,6 @@
       "niche": "fashion_accessories",
       "posted_at": "2026-12-29T18:00:55.828452",
       "platform": "instagram"
-    },
-    {
-      "product_id": "3256811753890476",
-      "title": "60/6/9/12Pack Drawer Organizers Clear Plastic Tub Containers for Bathroom Dressing Table Storage, Home Organization Make",
-      "price": 14.49,
-      "original_price": 14.49,
-      "discount_percent": 0.0,
-      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/S96f09a9c9e0046a68981ff1f8df880d6G.jpg",
-      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256811753890476.html",
-      "niche": "home_smart",
-      "posted_at": "2026-12-29T17:10:01.117797",
-      "platform": "telegram"
     }
   ]
 }
