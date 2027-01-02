@@ -1,7 +1,19 @@
 {
-  "updated_at": "2027-01-02T07:00:01.135165",
+  "updated_at": "2027-01-02T07:08:15.204245",
   "channel": "@TopDealsGadgetss",
   "products": [
+    {
+      "product_id": "3256805571085355",
+      "title": "Car Phone Holder Car Air Vent Clip Mount Mobile Cell Stand Smartphone GPS Support For 4.7-6.7 Inch Mobile Devices",
+      "price": 1.09,
+      "original_price": 1.09,
+      "discount_percent": 0.0,
+      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sf701acca70e6477da759d3e65f667bcb5.jpg",
+      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256805571085355.html",
+      "niche": "tech_gadgets",
+      "posted_at": "2027-01-02T07:08:15.204197",
+      "platform": "instagram"
+    },
     {
       "product_id": "3256812800393519",
       "title": "Car Phone Holder Car Air Vent Clip Mount Mobile Cell Stand Smartphone GPS Support For 4.7-6.7 Inch Mobile Devices",
@@ -588,18 +600,6 @@
       "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256807309441741.html",
       "niche": "fitness_health",
       "posted_at": "2026-12-29T10:57:01.140308",
-      "platform": "telegram"
-    },
-    {
-      "product_id": "3256809685371606",
-      "title": "1pc Space-Saving Stainless Steel Pot Lid and Cutting Board Organizer Combo - Heavy-Duty Countertop Rack, kitchen organiz",
-      "price": 4.05,
-      "original_price": 4.05,
-      "discount_percent": 0.0,
-      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/S2b0a16d6140f43d19a818df8755b65c77.jpg",
-      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256809685371606.html",
-      "niche": "home_smart",
-      "posted_at": "2026-12-29T09:10:01.108498",
       "platform": "telegram"
     }
   ]
