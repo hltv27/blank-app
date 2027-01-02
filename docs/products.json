@@ -1,7 +1,19 @@
 {
-  "updated_at": "2027-01-02T15:10:01.020904",
+  "updated_at": "2027-01-02T17:10:01.137326",
   "channel": "@TopDealsGadgetss",
   "products": [
+    {
+      "product_id": "3256805573096653",
+      "title": "Multi-functional Wall-mounted Organizer for Remote Controls and Mobile Phones",
+      "price": 1.09,
+      "original_price": 1.09,
+      "discount_percent": 0.0,
+      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/S6ff7299de58f4c6eb073e16eccab5ae6t.jpg",
+      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256805573096653.html",
+      "niche": "home_smart",
+      "posted_at": "2027-01-02T17:10:01.137213",
+      "platform": "telegram"
+    },
     {
       "product_id": "3256812469419367",
       "title": "Adjustable Phone Holder Stand Portable Foldable Desktop Phone Support  Universal Cell Phone Stand for iPhone, Samsung",
@@ -589,18 +601,6 @@
       "niche": "fitness_health",
       "posted_at": "2026-12-29T18:59:00.997320",
       "platform": "telegram"
-    },
-    {
-      "product_id": "3256813642205163",
-      "title": "SMAEL 8136 Men's Transparent Military Sport Dual Display Watch - 50M Waterproof LED Backlight Alarm Stopwatch, Shock Res",
-      "price": 18.39,
-      "original_price": 18.39,
-      "discount_percent": 0.0,
-      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/S9584e361000248c786327309ef048578v.jpg",
-      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256813642205163.html",
-      "niche": "fashion_accessories",
-      "posted_at": "2026-12-29T18:00:55.828452",
-      "platform": "instagram"
     }
   ]
 }
