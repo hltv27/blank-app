@@ -1,7 +1,19 @@
 {
-  "updated_at": "2027-01-02T07:08:15.204245",
+  "updated_at": "2027-01-02T09:10:01.199218",
   "channel": "@TopDealsGadgetss",
   "products": [
+    {
+      "product_id": "3256806869787703",
+      "title": "Plastic Desktop Storage Box for Remote Controls Tissues Cosmetics Office Supplies Living Room Organization",
+      "price": 1.09,
+      "original_price": 1.09,
+      "discount_percent": 0.0,
+      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sa1fc1dab88504ea092fc18fe95432e4e0.jpg",
+      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256806869787703.html",
+      "niche": "home_smart",
+      "posted_at": "2027-01-02T09:10:01.199158",
+      "platform": "telegram"
+    },
     {
       "product_id": "3256805571085355",
       "title": "Car Phone Holder Car Air Vent Clip Mount Mobile Cell Stand Smartphone GPS Support For 4.7-6.7 Inch Mobile Devices",
@@ -589,18 +601,6 @@
       "niche": "home_smart",
       "posted_at": "2026-12-29T11:09:21.276987",
       "platform": "instagram"
-    },
-    {
-      "product_id": "3256807309441741",
-      "title": "Resistance Band Fitness 5~120lbs Fitness Resistance Band Boxing Agility Training Workout Gym Equipment Yoga Pilates Acce",
-      "price": 2.47,
-      "original_price": 2.47,
-      "discount_percent": 0.0,
-      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/S04fe8e81e1cc420a89524c7fed4cfbf0V.png",
-      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256807309441741.html",
-      "niche": "fitness_health",
-      "posted_at": "2026-12-29T10:57:01.140308",
-      "platform": "telegram"
     }
   ]
 }
