@@ -1,7 +1,19 @@
 {
-  "updated_at": "2027-01-02T10:57:01.213540",
+  "updated_at": "2027-01-02T11:09:12.989600",
   "channel": "@TopDealsGadgetss",
   "products": [
+    {
+      "product_id": "3256805988067008",
+      "title": "Sports Bra Underwear Organizer Storage Box Panties Socks Storage Boxes Wardrobe Clothes Organizer Cabinet Drawers Separa",
+      "price": 1.09,
+      "original_price": 1.09,
+      "discount_percent": 0.0,
+      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/S3a7add191fe54497a864a1c8210b621aa.jpg",
+      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256805988067008.html",
+      "niche": "home_smart",
+      "posted_at": "2027-01-02T11:09:12.989547",
+      "platform": "instagram"
+    },
     {
       "product_id": "3256808520672935",
       "title": "Resistance Stretch Strap WOSWEIR-Yoga Rally Home Stretching Resistance Strap for Beginners Ladies Body Fitness Latin Dan",
@@ -589,18 +601,6 @@
       "niche": "fitness_health",
       "posted_at": "2026-12-29T14:51:20.030505",
       "platform": "instagram"
-    },
-    {
-      "product_id": "3256805092222770",
-      "title": "CURREN Top Brand Men's Watches Luxury Square Quartz Wristwatch  Waterproof Luminous Chronograph Watch for Men Date Clock",
-      "price": 25.44,
-      "original_price": 25.44,
-      "discount_percent": 0.0,
-      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/S182893de220045f59e85afe28b288391X.png",
-      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256805092222770.html",
-      "niche": "fashion_accessories",
-      "posted_at": "2026-12-29T12:57:01.098552",
-      "platform": "telegram"
     }
   ]
 }
