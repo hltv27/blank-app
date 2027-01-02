@@ -1,7 +1,19 @@
 {
-  "updated_at": "2027-01-02T19:03:15.639293",
+  "updated_at": "2027-01-02T20:55:01.164460",
   "channel": "@TopDealsGadgetss",
   "products": [
+    {
+      "product_id": "3256809403221225",
+      "title": "1-4PCS Men Classical Square Polarized Sports Sunglasses Lightweight PC Frame UV400 for Driving Fishing Cycling Unisex Du",
+      "price": 0.99,
+      "original_price": 0.99,
+      "discount_percent": 0.0,
+      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/Seddf880e32994fcb810519d5b4de6f3ce.jpg",
+      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256809403221225.html",
+      "niche": "fashion_accessories",
+      "posted_at": "2027-01-02T20:55:01.164384",
+      "platform": "telegram"
+    },
     {
       "product_id": "3256809536147617",
       "title": "Full Diamond Roman Literal Steel Strip Watch with Starry Charm Business Quartz Watch Set",
@@ -588,18 +600,6 @@
       "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F3256812883607563.html",
       "niche": "tech_gadgets",
       "posted_at": "2026-12-30T07:00:01.497240",
-      "platform": "telegram"
-    },
-    {
-      "product_id": "2255799945858896",
-      "title": "Curren Men's Watch Blue Dial Stainless Steel Band Date Mens Business Male Watches Waterproof Luxuries Men Wrist Watches ",
-      "price": 17.02,
-      "original_price": 17.02,
-      "discount_percent": 0.0,
-      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/Hcebd5c218f7d4267b03d8f02620e67b3F.jpg",
-      "affiliate_url": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3U0zmAm&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F2255799945858896.html",
-      "niche": "fashion_accessories",
-      "posted_at": "2026-12-29T20:55:01.085207",
       "platform": "telegram"
     }
   ]
